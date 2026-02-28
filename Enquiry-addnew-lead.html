@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="x-ua-compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="description" content="" />
+	<meta name="keyword" content="" />
+	<meta name="author" content="flexilecode" />
+	<!--! The above 6 meta tags *must* come first in the head; any other head content must come *after* these tags !-->
+	<!--! BEGIN: Apps Title-->
+	<title>KOZ'M SALON</title>
+	<!--! END:  Apps Title-->
+	<!--! BEGIN: Favicon-->
+	<link rel="shortcut icon" type="image/x-icon" href="assets/images/k-fevi.png" />
+	<!--! END: Favicon-->
+	<!--! BEGIN: Bootstrap CSS-->
+	<link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+	<!--! END: Bootstrap CSS-->
+	<!--! BEGIN: Vendors CSS-->
+	<link rel="stylesheet" type="text/css" href="assets/vendors/css/vendors.min.css" />
+	<link rel="stylesheet" type="text/css" href="assets/vendors/css/daterangepicker.min.css" />
+	<!--! END: Vendors CSS-->
+	<!--! BEGIN: Custom CSS-->
+	<link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+	<!--! END: Custom CSS-->
+	<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+	<div class="modal-dialog modal-lg" role="document">
+		<div class="modal-content show-modal-content form_content">
+			<style>
+				.select2-container {
+					width: 70px !important;
+				}
+
+				.select2-selection__clear,
+				.select2-selection__arrow {
+					display: none !important;
+				}
+
+				.select2-selection__rendered {
+					padding: 0 !important;
+				}
+
+				.select2-selection {
+					background: transparent !important;
+				}
+
+				.select2-selection__rendered {
+					color: #FFF !important;
+				}
+			</style>
+			<div class="card">
+				<div class="card-header mainhead">
+					<h3 class="mb-0 card-title" style="color: #FFF;">Lead Management</h3>
+				</div>
+				<div class="card-body">
+					<form id="menu-form" enctype="multipart/form-data">
+						<div class="row">
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label class="form-label">Contact number</label>
+									<div class="input-group">
+										<span class="input-group-append">
+											<button class="btn btn-primary" type="button">+91</button>
+										</span>
+										<input type="text" class="form-control numb" name="contact_number"
+											id="contact_number" placeholder="Contact number" value="" required="">
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label class="form-label">Client Name</label>
+									<input type="text" class="form-control" name="name" id="name" placeholder="Name"
+										value="" required="">
+									<input type="hidden" class="form-control" id="id" name="id" value="" required="">
+
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12" style="display:none;">
+								<div class="form-group">
+									<label class="form-label">Company Name</label>
+									<input type="text" class="form-control" name="com_name" id="com_name"
+										placeholder="Company Name" value="">
+									<input type="hidden" class="form-control" id="id" name="id" value="" required="">
+
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label class="form-label">Email ID</label>
+									<input type="email" class="form-control" name="email" id="email" placeholder="email"
+										value="" onkeyup="">
+
+								</div>
+							</div>
+							<div class="col-lg-2 col-md-2 col-sm-12">
+								<div class="form-group">
+									<div class="form-label">Gender</div>
+									<div class="form-group">
+										<label class="custom-control custom-radio">
+											<input type="radio" class="custom-control-input" name="gender" value="1"
+												checked="">
+											<span class="custom-control-label pointer">Male</span>
+										</label>
+										<label class="custom-control custom-radio">
+											<input type="radio" class="custom-control-input" name="gender" value="2">
+											<span class="custom-control-label pointer">Female</span>
+										</label>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-lg-4 col-md-4 col-sm-12">
+								<div class="form-group">
+									<label class="form-label">Address</label>
+									<textarea class="form-control" id="address" rows="2" name="address"
+										placeholder="Write text here ..."></textarea>
+								</div>
+							</div>
+							<div class="col-lg-6 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label class="form-label">Query</label>
+									<textarea class="form-control" id="query" rows="2" name="query"
+										placeholder="Write text here ..."></textarea>
+								</div>
+							</div>
+
+							<div class="col-lg-6 col-md-6 col-sm-12" style="display:none;">
+								<div class="form-group">
+									<label class="form-label">Remarks</label>
+									<textarea class="form-control" id="address" rows="2" name="remarks"
+										placeholder="Write text here ..."></textarea>
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-lg-4 col-md-4 col-sm-12">
+								<div class="form-group">
+									<label class="form-label">Next Follow up Date</label>
+									<input type="date" class="form-control" id="follow_up" name="follow_up"
+										value="2026-02-13">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-4 col-sm-12">
+								<div class="form-group">
+									<label class="form-label">Next Follow up Time</label>
+									<input type="time" class="form-control" id="follow_up_time" name="follow_up_time"
+										value="02:36:23" step="1">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-4 col-sm-12">
+								<div class="form-group">
+									<label for="branch_id">Source of Lead</label>
+									<select type="text" class="form-control" name="source" id="source" required="">
+										<option value="7">Walkin</option>
+
+										<option value="8">Facebook</option>
+
+										<option value="9">Instagram</option>
+
+										<option value="10">Telephone</option>
+
+										<option value="11">Reference</option>
+
+										<option value="12">Web</option>
+
+										<option value="13">QR Scanner</option>
+
+									</select>
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-lg-4 col-md-4 col-sm-12">
+								<div class="form-group">
+									<label for="branch_id">Lead Type</label>
+									<select type="text" class="form-control" name="query_type" id="query_type"
+										required="">
+										<option value="0">Cold</option>
+
+										<option value="1">Warm</option>
+
+										<option value="2">Hot</option>
+
+									</select>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-4 col-sm-12">
+								<div class="form-group">
+									<label for="branch_id">Lead Status</label>
+									<select type="text" class="form-control" name="query_status" id="query_status"
+										required="">
+										<option value="0">Pending</option>
+
+										<option value="1">Closed</option>
+
+										<option value="2">Converted</option>
+
+									</select>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-4 col-sm-12">
+								<div class="form-group">
+									<label for="branch_id">Query For</label>
+									<select type="text" class="form-control" name="query_for" id="query_for"
+										required="">
+										<option value="0">Bridal</option>
+
+										<option value="1">Groom</option>
+
+										<option value="2">Party Makeup</option>
+
+										<option value="3">Skin Treatment</option>
+
+										<option value="4"> Hair Treatment</option>
+
+										<option value="5">Hair Patch</option>
+
+										<option value="6">Manicure</option>
+
+										<option value="7">Padicure</option>
+
+										<option value="8">Product</option>
+
+										<option value="9">Nail</option>
+
+									</select>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-4 col-sm-12" style="display:none;">
+								<div class="form-group">
+									<label for="branch_id">Select branch</label>
+									<select type="text" class="form-control" name="branch_id" id="branch_id"
+										required="">
+										<option value="535">Kozm the unisex salon</option>
+
+									</select>
+								</div>
+							</div>
+						</div>
+
+
+						<div class="col-lg-12 col-md-12 col-sm-12">
+							&nbsp;&nbsp;<button type="button"
+								class="btn btn-app mr-2 mt-1 mb-1 btn-secondary pull-right"
+								data-dismiss="modal">Close</button>
+							<button class="btn btn-app btn-danger mr-2 mt-1 mb-1 us-button pull-right">
+								<i class="fa fa-save"></i> Save
+							</button>
+
+						</div>
+					</form>
+				</div>
+
+			</div>
+
+			<script>
+				$(function () {
+					searchSelectBox();
+					$('#menu-form').on('submit', function (e) {
+						e.preventDefault();
+						$('.us-button').toggleClass('btn-loading ');
+
+						var edit_id = $('#id').val();
+						var qstr = "enquiry";
+						if (edit_id > 0) {
+							qstr += "?akey=edit&edit_id=" + edit_id;
+						} else {
+							qstr += "?akey=new";
+						}
+						$.ajax({
+							url: CDN + qstr,
+							type: "POST",
+							data: new FormData(this), // Data sent to server, a set of key/value pairs (i.e. form fields and values)
+							dataType: 'json',
+							contentType: false,       // The content type used when sending data to the server.
+							cache: false,             // To unable request pages to be cached
+							processData: false,        // To send DOMDocument or non processed data file it is set to false
+							success: function (data)   // A function to be called if request succeeds
+							{
+								$('.us-button').toggleClass('btn-loading ');
+
+
+								if (data['success'] == '2') {
+									verify_session();
+								} else if (data['success'] == '1') {
+									$("#menu-form").find("input").val("");
+									$("#menu-form").find("textarea").val("");
+									$("#menu-form-bill").find(".contact_number").val("");
+									var sourceEnq = $(".sourceEnq").val();
+									var typeEnq = $(".typeEnq").val();
+									var statusEnq = $(".statusEnq").val();
+
+									var filter = $(".expense").find(".filters").val();
+									process_datatable($('#item-table'), '', '', filter, sourceEnq, typeEnq, statusEnq);
+									notif({
+										msg: data['msg'],
+										type: "custommsgSuccess",
+										position: "right"
+									});
+								} else if (data['success'] == '0') {
+									notif({
+										msg: data['msg'],
+										type: "custommsgSuccess",
+										position: "right"
+									});
+								} else {
+									notif({
+										msg: "Something went wrong.",
+										type: "warning",
+										position: "center"
+									});
+								}
+								$("#largeModal").modal('hide');
+							},
+							error: function (xhr, ajaxOptions, thrownError) {
+								verify_session();
+							}
+						});
+					});
+
+					fieldsValidate();
+				});
+
+			</script>
+
+			<script type="text/javascript" language="javascript" src="datatables/alltables.js"></script>
+		</div>
+	</div>
+</body>
+
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="keyword" content="" />
+    <meta name="author" content="flexilecode" />
+    <!--! The above 6 meta tags *must* come first in the head; any other head content must come *after* these tags !-->
+    <!--! BEGIN: Apps Title-->
+    <title>KOZ'M SALON</title>
+    <!--! END:  Apps Title-->
+    <!--! BEGIN: Favicon-->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/k-fevi.png" />
+    <!--! END: Favicon-->
+    <!--! BEGIN: Bootstrap CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+    <!--! END: Bootstrap CSS-->
+    <!--! BEGIN: Vendors CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/vendors.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/daterangepicker.min.css" />
+    <!--! END: Vendors CSS-->
+    <!--! BEGIN: Custom CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+    <!--! END: Custom CSS-->
+	<link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <div class="modal-content show-modal-content form_content">
+      <div class="card">
+    	<div class="card-header mainhead custom-header">
+			<div>
+				<h3 class="card-title" style="color: #fff;">Coupon Details</h3>
+			</div> 
+		</div>
+    	<div class="card-body">
+    		<form id="menu-form-coupon" enctype="multipart/form-data">
+    		    <div class="row"> 
+					<div class="col-lg-4 col-md-6 col-sm-12">
+    					<div class="form-group">
+						<label for="cat_name">Coupon Code</label>
+    						<input type="text" class="form-control" name="name" id="name" placeholder="Coupon name" value="" required=""> 
+    						<input type="hidden" class="form-control" name="id" id="expid" placeholder="Category" value="" required=""> 
+							<span id="err_msg" style="color:red;"></span>
+    					</div>
+					</div> 
+					<div class="col-lg-4 col-md-6 col-sm-12">
+						<div class="form-group">
+						<label for="table_chairs">Coupon Start Date</label>
+    						<input type="date" class="form-control" name="start_date" value="" required=""> 
+    					</div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12">
+						<div class="form-group">
+						<label for="table_chairs">Coupon End Date</label>
+    						<input type="date" class="form-control" name="end_date" value="" required=""> 
+    					</div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12">
+						<div class="form-group">
+							<label for="table_chairs">Minimum Bill Price</label>
+    						<input type="text" class="form-control " name="price" placeholder="Minimum bill price" value="0.00">
+						</div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12">
+						<div class="form-group">
+							<label for="table_chairs">Discount in (%)</label>
+    						<input type="text" class="form-control " name="disc" placeholder="Discount %" value="0.00">
+						</div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12">
+						<div class="form-group">
+							<label for="table_chairs">Maximum Discount in (RS)</label>
+    						<input type="text" class="form-control " name="max_disc" placeholder="Max discount (RS)" value="0.00">
+						</div> 
+					</div>
+    				 <div class="col-lg-4 col-md-4 col-sm-12">	
+    					<div class="form-group">
+							<label for="branch_id">Active Or Inactive</label>
+    						<select type="text" class="form-control" name="active_inactive" id="active_inactive" required="">  
+								 <option value="1">Active</option>
+								 <option value="0">Inactive</option>
+							</select>
+    					</div>
+					</div> 	
+					<div class="col-lg-4 col-md-6 col-sm-12">
+						<div class="form-group">
+							<label for="table_chairs">Remarks</label>
+    						<textarea type="text" class="form-control" rows="3" name="remarks" placeholder="Remarks"></textarea>
+						</div> 
+					</div>
+    				 <div class="col-lg-4 col-md-4 col-sm-12" style="display:none;">	
+    					<div class="form-group">
+							<label for="branch_id">Select branch</label>
+    						<select type="text" class="form-control" name="branch_id" id="branch_id" required="">  
+																	  <option value="535">Kozm the unisex salon</option>
+										  
+														</select>
+    					</div>
+					</div> 				</div>
+    				<div class="col-lg-12 col-md-12 col-sm-12">
+                            &nbsp;&nbsp;<button type="button" class="btn btn-app mr-2 mt-1 mb-1 btn-secondary pull-right" data-dismiss="modal">Close</button>
+    				            					<button class="btn btn-app btn-danger mr-2 mt-1 mb-1 us-button pull-right">
+        						<i class="fa fa-save"></i> Save
+        					</button>
+			             
+    				</div>
+    		    </form></div>
+    			
+    	</div>
+    
+	<script>
+	$(function(){
+		$('#name').on('keyup',function(){
+			var edit_id = $('#expid').val();
+			var name = $(this).val();
+			
+			$.ajax({
+				url:CDN+"ajax/findDuplicates",
+				type:"POST",
+				data:{val:name,tableName:'coupon',fieldName:'coupon_code',eid:edit_id},
+				dataType:'JSON',
+				success:function(res){
+					if(res['duplicate']=='1'){
+						$('#err_msg').html("Coupon code already exist! Please choose other name");
+						$('#name').val("");
+					}else{
+						$('#err_msg').html("");
+					}
+				}
+			});
+		});
+		
+		$('#menu-form-coupon').on('submit',function(e){
+			e.preventDefault();
+			  	$('.us-button').toggleClass('btn-loading ');
+			  var edit_id = $('#expid').val();
+			  var qstr="coupon";
+			  if(edit_id > 0){
+				qstr += "?akey=edit&edit_id="+edit_id;
+			  }else{
+			     qstr += "?akey=new";
+			  }
+			    $.ajax({
+					url: CDN+qstr,
+					type: "POST",             
+					data: new FormData(this), // Data sent to server, a set of key/value pairs (i.e. form fields and values)
+                    dataType: 'json',
+					contentType: false,       // The content type used when sending data to the server.
+					cache: false,             // To unable request pages to be cached
+					processData:false,        // To send DOMDocument or non processed data file it is set to false
+					success: function(data)   // A function to be called if request succeeds
+					{
+					  	$('.us-button').toggleClass('btn-loading ');
+					   
+					  if(data['success'] == '2'){
+					    verify_session();
+					  }else if(data['success'] == '1'){
+						  $('#menu-form-coupon').find("input").val("");
+						  process_datatable();
+				          notif({
+                				msg: data['msg'],
+                			    type: "custommsgSuccess",
+                				position: "right"
+                			});
+					  }else if(data['success'] == '0'){
+						    notif({
+                				msg: data['msg'],
+                				type: "warning",
+                				position: "center"
+                			});
+					  }else{
+						    notif({
+                				msg: "Something went wrong.",
+                				type: "warning",
+                				position: "center"
+                			});
+					  }
+					  if(edit_id > 0){
+					  $("#largeModal").modal('hide');
+					  }
+					},
+					error: function (xhr, ajaxOptions, thrownError) { 
+					    verify_session();
+					}
+				});
+		});
+		
+		$(".exp_category").autocomplete({
+			source: function(request, response) {
+				$.getJSON("expenses.php", { term: request.term}, response);
+			},
+			minLength: 1,
+			select:function (event, ui) {  
+				var row=$(this).parents('form');
+				row.find('#exp_category_id').val(ui.item.id);	 
+			}
+		});	
+		fieldsValidate();
+	});
+	
+	</script>
+	
+	<script type="text/javascript" language="javascript" src="datatables/alltables.js"></script>			
+	</div>
+
+        <div class="divOverlay" id="overlay">
+                    <img src="" class="overlay-gif">
+                </div>
+
+                <div class="dropdown info-float-btn" style="position: fixed;right: 10px;bottom: 10px;z-index: 120000 !important;">
+				<button type="button" onclick="record_edit('0','fetch_info','','','_info_modal');" class="btn btn-info mr-2" style="margin-top:8px;border:none;padding: 0px;display: flex;align-items: center;justify-content: center;width: 40px;height: 40px;"><i class="fa fa-info-circle" aria-hidden="true" style="font-size: 30px;padding: 0 4px;"></i></button>
+			</div>
+            <div class="dropdown info-float-btn" style="position: fixed;right: 10px;bottom: 10px;z-index: 120000 !important;">
+				<button type="button" id="another_bill_btn" onclick="window.open('https://file:///E:/New%20Salon/Duralux-admin-1.0.0/Duralux-admin-1.0.0/Quick-bill.html');" class="btn btn-warning mr-2" style="padding: 0px 10px; display: flex; align-items: center; justify-content: center; width: auto; height: 40px; position: fixed; right: 60px; bottom: 10px;">Do Another Billing</button>
+			</div>
+
+            
+</body>
+</html>

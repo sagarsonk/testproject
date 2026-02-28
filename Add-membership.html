@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="keyword" content="" />
+    <meta name="author" content="flexilecode" />
+    <!--! The above 6 meta tags *must* come first in the head; any other head content must come *after* these tags !-->
+    <!--! BEGIN: Apps Title-->
+    <title>KOZ'M SALON</title>
+    <!--! END:  Apps Title-->
+    <!--! BEGIN: Favicon-->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/k-fevi.png" />
+    <!--! END: Favicon-->
+    <!--! BEGIN: Bootstrap CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+    <!--! END: Bootstrap CSS-->
+    <!--! BEGIN: Vendors CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/vendors.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/daterangepicker.min.css" />
+    <!--! END: Vendors CSS-->
+    <!--! BEGIN: Custom CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+    <!--! END: Custom CSS-->
+	<link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <div class="card">
+    	<div class="card-header mainhead custom-header">
+			<div>
+				<h3 class="card-title" style="color: #fff;">Membership Category</h3>
+			</div> 
+		</div>
+    	<div class="card-body">
+    		<form id="menu-form-membership" enctype="multipart/form-data">
+    		    <div class="row"> 
+					<div class="col-lg-4 col-md-6 col-sm-12">
+    					<div class="form-group">
+						<label for="cat_name">Membership Name</label>
+    						<input type="text" class="form-control" name="name" id="name" placeholder="Membership name" value="" required=""> 
+    						<input type="hidden" class="form-control" name="id" id="expid" placeholder="Category" value="" required=""> 
+						 
+    					</div>
+					</div> 
+					<div class="col-lg-4 col-md-6 col-sm-12">
+						<div class="form-group">
+						<label for="table_chairs">Membership duration (in days)</label>
+    						<input type="number" class="form-control" name="duration" placeholder="Duration" value="" required=""> 
+    					</div>
+					</div> 
+					<div class="col-lg-4 col-md-6 col-sm-12">
+					    <div class="form-group">
+					        <label>Membership Type</label>
+					        <div class="input-group">
+					            <select class="form-control membership_type" name="membership_type">
+					                <option value="0">Loyalty Membership</option>
+					                <option value="1">Prepaid Membership</option>
+					            </select>
+					        </div>
+					    </div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="form-group">
+						    <label for="table_chairs">Price</label>
+    						<input type="text" class="form-control " name="price" placeholder="Membership price" value="0.00">
+                        </div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12 prepaid-div" style="">
+                                            <div class="form-group">
+						<label for="table_chairs">Membership Credit</label>
+    						<input type="text" class="form-control " name="mcredit" placeholder="Membership Credit" value="0.00">
+                                            </div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12 loyalty-div" style="display: none;">
+                                            <div class="form-group">
+						<label for="table_chairs">Discount % for each service on other days</label>
+    						<input type="text" class="form-control " name="discount_per" id="discount_per" placeholder="Discount %" value="0.00">
+                                            </div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12 loyalty-div" style="display: none;">
+                        <div class="form-group">
+						    <label for="table_chairs">Discount % for Friday</label>
+    						<input type="text" class="form-control " name="discount_friday" id="discount_friday" placeholder="Discount %" value="0.00">
+                        </div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12 loyalty-div" style="display: none;">
+                        <div class="form-group">
+						    <label for="table_chairs">Discount % for Saturday</label>
+    						<input type="text" class="form-control " name="discount_saturday" id="discount_saturday" placeholder="Discount %" value="0.00">
+                        </div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12 loyalty-div" style="display: none;">
+                        <div class="form-group">
+						    <label for="table_chairs">Discount % for Sunday</label>
+    						<input type="text" class="form-control " name="discount_sunday" id="discount_sunday" placeholder="Discount %" value="0.00">
+                        </div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12">
+						<div class="form-group">
+							<label for="table_chairs">Reward Point</label>
+    						<input type="text" class="form-control " name="reward_point" placeholder="Reward Point" value="0">
+						</div> 
+					</div>
+					<div class="col-lg-4 col-md-6 col-sm-12">
+					    <div class="form-group">
+					        <label form="special_discount">Is special discount enable?</label>
+					        <select class="form-control" name="special_disc">
+					            <option value="0">No</option>
+					            <option value="1">Yes</option>
+					        </select>
+					    </div>
+					</div>
+					
+					 
+    				 <div class="col-lg-4 col-md-4 col-sm-12" style="display:none;">	
+    					<div class="form-group">
+							<label for="branch_id">Select branch</label>
+    						<select type="text" class="form-control" name="branch_id" id="branch_id" required="">  
+																	  <option value="535">Kozm the unisex salon</option>
+										  
+														</select>
+    					</div>
+					</div> 				</div>
+    				<div class="col-lg-12 col-md-12 col-sm-12">
+                            &nbsp;&nbsp;
+                            <button class="btn btn-app btn-danger mr-2 mt-1 mb-1 us-button pull-right">
+        						<i class="fa fa-save"></i> Save</button>
+                            <button type="button" class="btn btn-app mr-2 mt-1 mb-1 btn-secondary pull-right" data-dismiss="modal">Close</button>
+    				            					
+			             
+    				</div>
+    		    </form></div>
+    			
+    	</div>
+
+        <div class="divOverlay" id="overlay">
+                    <img src="" class="overlay-gif">
+                </div>
+
+                <div class="dropdown info-float-btn" style="position: fixed;right: 10px;bottom: 10px;z-index: 120000 !important;">
+				<button type="button" onclick="record_edit('0','fetch_info','','','_info_modal');" class="btn btn-info mr-2" style="margin-top:8px;border:none;padding: 0px;display: flex;align-items: center;justify-content: center;width: 40px;height: 40px;"><i class="fa fa-info-circle" aria-hidden="true" style="font-size: 30px;padding: 0 4px;"></i></button>
+			</div>
+            <div class="dropdown info-float-btn" style="position: fixed;right: 10px;bottom: 10px;z-index: 120000 !important;">
+				<button type="button" id="another_bill_btn" onclick="window.open('https://file:///E:/New%20Salon/Duralux-admin-1.0.0/Duralux-admin-1.0.0/Quick-bill.html');" class="btn btn-warning mr-2" style="padding: 0px 10px; display: flex; align-items: center; justify-content: center; width: auto; height: 40px; position: fixed; right: 60px; bottom: 10px;">Do Another Billing</button>
+			</div>
+</body>
+</html>

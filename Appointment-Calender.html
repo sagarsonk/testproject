@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="keyword" content="" />
+    <meta name="author" content="flexilecode" />
+    <!--! The above 6 meta tags *must* come first in the head; any other head content must come *after* these tags !-->
+    <!--! BEGIN: Apps Title-->
+    <title>KOZ'M SALON</title>
+    <!--! END:  Apps Title-->
+    <!--! BEGIN: Favicon-->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/k-fevi.png" />
+    <!--! END: Favicon-->
+    <!--! BEGIN: Bootstrap CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+    <!--! END: Bootstrap CSS-->
+    <!--! BEGIN: Vendors CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/vendors.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/daterangepicker.min.css" />
+    <!--! END: Vendors CSS-->
+    <!--! BEGIN: Custom CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+    <!--! END: Custom CSS-->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<!--Body Start-->
+<body>
+    <!--! ================================================================ !-->
+    <!--! [Start] Navigation Manu !-->
+    <!--! ================================================================ !-->
+    <nav class="nxl-navigation">
+        <div class="navbar-wrapper">
+            <div class="m-header">
+                <a href="index.html" class="b-brand">
+                    <!-- ========   change your logo hear   ============ -->
+                    <img src="assets/images/Final Logo Kcozm PNG.png" class="logo logo-lg" height="70" width="200" />
+                    <img src="assets/images/k-fevi.png" alt="" class="logo logo-sm" height="55" width="30" />
+                </a>
+            </div>
+
+
+            <div class="navbar-content">
+                <ul class="nxl-navbar">
+
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="index.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="fa-solid fa-calculator "></i></span>
+                            <span class="nxl-mtext ">Billing</span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascript:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-unity"></i></span>
+                            <span class="nxl-mtext ">Admin's Master</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                         <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="Role-manegment.html">Role Management</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="Branch.html">Branch </a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="user-registration.html">User registration</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="enquiry.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="fa-solid fa-circle-info"></i></span>
+                            <span class="nxl-mtext">Enquiry</span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="Appointment-Calender.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-calendar-week"></i></span>
+                            <span class="nxl-mtext">Appointment Calender</span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="Appointment.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-calendar2-check"></i></span>
+                            <span class="nxl-mtext">Appointment </span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascript:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-kanban"></i></span>
+                            <span class="nxl-mtext">Manage</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                        <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="manage-services.html">Service</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="manage-package.html">Package</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="manage-courses.html">Courses</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="manage-Membership.html">Membership</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="manage-coupon.html">Coupon</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascripti:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-pie-chart"></i></span>
+                            <span class="nxl-mtext">Masters</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                        <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="masters-clientmanagement.html">Client
+                                    Management</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="Expense.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-currency-rupee"></i></span>
+                            <span class="nxl-mtext">Expenses </span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascript:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-clipboard"></i></span>
+                            <span class="nxl-mtext">Inventory</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                        <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="Inventory-productmenu.html">Product Menu</a>
+                            </li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascript:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-card-checklist"></i></span>
+                            <span class="nxl-mtext">HR</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                        <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="Attendence1.html">Attendence </a></li>
+
+                        </ul>
+                    </li>
+
+            </div>
+        </div>
+    </nav>
+    
+    <!--! ================================================================ !-->
+    <!--! [End]  Navigation Manu !-->
+    <!--! ================================================================ !-->
+    <!--! ================================================================ !-->
+    <!--! [Start] Header !-->
+    <!--! ================================================================ !-->
+    <header class="nxl-header">
+        <div class="header-wrapper">
+            <!--! [Start] Header Left !-->
+            <div class="header-left d-flex align-items-center gap-4">
+                <!--! [Start] nxl-head-mobile-toggler !-->
+                <a href="javascript:void(0);" class="nxl-head-mobile-toggler" id="mobile-collapse">
+                    <div class="hamburger hamburger--arrowturn">
+                        <div class="hamburger-box">
+                            <div class="hamburger-inner"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="d-flex order-lg-2 ml-auto header-rightmenu  mt-2">		 
+				<div class="nav navbar-nav header-nav"> 
+							
+					<h4 class="text-center">
+                        <b>Kozm the unisex salon</b>
+                    </h4>
+					<h6 class="text-center">
+                        <b>Account expires on 24th February 2026 </b>
+                    </h6>
+				</div>		
+			</div>   
+                <!--! [Start] nxl-head-mobile-toggler !-->
+                <!--! [Start] nxl-navigation-toggle !-->
+                <div class="nxl-navigation-toggle">
+                    <a href="javascript:void(0);" id="menu-mini-button">
+                        <i class="feather-align-left"></i>
+                    </a>
+                    <a href="javascript:void(0);" id="menu-expend-button" style="display: none">
+                        <i class="feather-arrow-right"></i>
+                    </a>
+                </div>
+               
+            </div>
+            
+            <!--! [Start] Header Right !-->
+            <div class="header-right ms-auto">
+                <div class="d-flex align-items-center">
+                    <div class="dropdown nxl-h-item nxl-header-search">
+                        <a href="Quick-bill.html"><button type="button" id="quick-bill" onclick="load_content('billing',1);" class="btn btn-primary btn-xs" style="margin-top:8px;" >QUICK BILL</button></a>   
+                    </div>
+                    
+                    <div class="nxl-h-item d-none d-sm-flex">
+                        <div class="full-screen-switcher">
+                            <a href="javascript:void(0);" class="nxl-head-link me-0" onclick="$('body').fullScreenHelper('toggle');">
+                                <i class="feather-maximize maximize"></i>
+                                <i class="feather-minimize minimize"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="dropdown nxl-h-item">
+                        <a class="nxl-head-link me-3" data-bs-toggle="dropdown" href="#" role="button" data-bs-auto-close="outside">
+                            <i class="feather-bell"></i>
+                            <span class="badge bg-danger nxl-h-badge"></span>
+                        </a>   
+                    </div>
+
+                    <div class="dropdown nxl-h-item">
+                        <a href="javascript:void(0);" data-bs-toggle="dropdown" role="button" data-bs-auto-close="outside">
+                            <img src="assets/images/user1.jpg" alt="user-image" class="img-fluid user-avtar me-0" />
+                        </a>
+
+                        <div class="dropdown-menu dropdown-menu-end nxl-h-dropdown nxl-user-dropdown">
+                            <div class="dropdown-header">
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/images/avatar/1.png" alt="user-image" class="img-fluid user-avtar" />
+
+                                   <div>
+                                        <h6 class="text-dark mb-0">Sagar</h6>
+                                        <span class="fs-12 fw-medium text-muted">beauticion</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="dropdown"></div>
+                            <a href="./auth-login-minimal.html" class="dropdown-item">
+                                <i class="feather-log-out"></i>
+                                <span>Logout</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--! [End] Header Right !-->
+        </div>
+    </header>
+
+    
+                
+				<div class="table-responsive">
+				<!--<a class="btn btn-app btn-indigo mr-2 mt-1 mb-1" onClick="tableToExcel('excel','food_menu','Menu');">
+					<i class="fa fa-file-excel-o" data-toggle="tooltip" title="fa fa-file-excel-o"></i> Excel
+				</a>-->
+				<!--<a class="btn btn-app btn-indigo mr-2 mt-1 mb-1" onClick="tableToExcel('pdf','food_menu','Menu');">
+					<i class="fa fa-file-pdf-o" data-toggle="tooltip" title="fa fa-file-pdf-o"></i> PDF
+				</a>-->
+
+        </div>
+        
+				</div>
+			</div>
+    <!--! ================================================================ !-->
+    <!--! [End] Header !-->
+    <!--! ================================================================ !-->
+    <!--! ================================================================ !-->
+    <!--! [Start] Main Content !-->
+    <!--! ================================================================ !-->
+    <main class="nxl-container">
+
+        <div class="side-app" id="appContent"> 
+    
+    <style>	
+	
+	
+	#calendar-full {
+		max-width: 100%;
+		padding:0; 
+	}
+	
+	div.fc-scroller{
+	    overflow: hidden scroll !important;
+        height: 413px;
+	}
+	
+	.fc-time-grid .fc-slats td {
+        height: 2.5em;
+    }
+    
+    .fc-row th { 
+        font-size: 13px; 
+        padding: 14px 0px 14px 0px;
+        padding: 14px 0px 14px 0px;
+    } 
+    
+    .fc-day-grid{
+        display:none;
+    } 
+    .fc button{
+    background: #20232a;
+    color: #fff;
+    }
+    
+    .fc-axis{
+        width:55px !important;
+        font-size: 14px; 
+    }
+
+    .fc-view-container {
+        overflow-y: scroll;
+        position: relative;
+    }
+    
+    .fc table {
+        min-width: 200px !important;
+        width: -webkit-fill-available;
+    }
+    
+    .fc-day-header{
+        min-width: 100px !important;
+        max-width: 100px !important;
+    }
+    
+    .fc-resource-cell{
+        min-width: 100px !important;
+        max-width: 100px !important;
+    }
+    .fc-widget-content {
+        min-width: 100px !important;
+        max-width: 100px !important;
+    }
+    
+    .fc-time-grid-container {
+        height: 100vh !important;
+        overflow: unset !important;
+    }
+    
+    .fc-axis {
+        min-width: 100px !important;
+        max-width: 100px !important;
+		max-height:100px !important;
+		max-height:100px !important;
+        position: sticky;
+        left: 0;
+		background-color:#fff;
+		z-index:1;
+		color:#00189a;
+   }
+   
+  .fc-bgevent-container .fc-bgevent{
+	   background-color:red;
+   }
+   
+   .changeColor{
+	   background-color:#D3D3D3;
+		opacity: 0.50;
+		
+   }
+	
+	.select2-selection__choice{
+		color:#000;
+	}
+
+.stafffilter{
+	display:none;
+}
+
+	
+</style> 
+
+	<div class="card"> 
+		<div class="col-sm-3 stafffilter">
+			<label for="table_name" class="text-dark">Employee Filters</label>
+			    <div class="input-group m-2" style="border:1px solid black;"> 
+					<select class="form-control  selectEmp" name="employee_id[]" style="background-color:#FFF !important">
+						<option value="">All</option>
+                        <option value="1">Admin</option>
+                        <option value="3">Pooja</option>
+                        <option value="5">Athrav</option>
+                        <option value="7">Ritu</option>
+                        <option value="8">Ankit</option>
+                        <option value="10">Prashik</option>
+                        <option value="13">Komal Ma'am</option>
+                        <option value="15">Neha</option>
+                        <option value="16">Alisha</option>
+                        <option value="17">Sanjana</option>
+                        <option value="18">Mayuri</option>
+                        <option value="19">Jayant</option>
+                        <option value="20">Kadambari</option>
+                        <option value="21">Samiksha</option>
+                        <option value="22">Pallavi</option>
+                    </select>
+				</div>
+		</div>
+
+		<div class="card-body" style="padding:0;">	
+			<div id="calendar-full" class="fc-calendar fc fc-unthemed fc-ltr"><div class="fc-toolbar shadow p-1 mb-1  roundedfc-header-toolbar"><div class="fc-left"><div class="fc-button-group"><button type="button" class="fc-prev-button fc-button fc-state-default fc-corner-left" aria-label="prev"><span class="fc-icon fc-icon-left-single-arrow"></span></button><button type="button" class="fc-next-button fc-button fc-state-default fc-corner-right" aria-label="next"><span class="fc-icon fc-icon-right-single-arrow"></span></button></div><ul class="nav header-nav" style="padding:1px"><li class="nav-item dropdown header-option m-2" style="padding:0px"><a class="nav-link dropdown-toggle" style="padding:3px !important" data-toggle="dropdown" href="javascript:void(0)" role="button" aria-haspopup="true" aria-expanded="false"><i class="fe fe-info mr-2"></i>Appointtment Status</a><div class="dropdown-menu dropdown-menu-left" x-placement="bottom-start" style="position: absolute; will-change: transform; top: 0px; left: 0px; transform: translate3d(9px, 51px, 0px);"><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter('');">All <span class="badge pull-right" style="background-color:#ffffff">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(0);">Pending <span class="badge pull-right" style="background-color:#ff0000">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(3);">In Salon<span class="badge pull-right" style="background-color:#b7d968">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(4);">Job Started<span class="badge pull-right" style="background-color:#3f00ff">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(5);">Job Completed<span class="badge pull-right" style="background-color:#605e63">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(6);">Not Visited<span class="badge pull-right" style="background-color:#d611a5">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(2);">Billed<span class="badge pull-right" style="background-color:#11f600">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="#"></a> </div></li><label class="mt-1 mr-2 ml-1">Staff </label><select class="form-control staff_sel  selectEmp col-sm-5" name="employee_id[]" style="background-color:#FFF !important"><option value="">All</option><option value="1">Admin</option> <option value="3">Pooja</option> <option value="5">Athrav</option> <option value="7">Ritu</option> <option value="8">Ankit</option> <option value="15">Neha</option> <option value="16">Alisha</option> <option value="17">Sanjana</option> <option value="18">Mayuri</option> <option value="19">Jayant</option> <option value="20">Kadambari</option> <option value="21">Samiksha</option> <option value="22">Pallavi</option> </select></ul></div><div class="fc-right"><div class="fc-button-group"><button type="button" class="fc-agendaDay-button fc-button fc-state-default fc-corner-left fc-state-active">day</button><button type="button" class="fc-agendaWeek-button fc-button fc-state-default fc-corner-right">week</button></div></div><div class="fc-center"><h2>February 7, 2026</h2></div><div class="fc-clear"></div></div><div class="fc-view-container" style=""><div class="fc-view fc-agendaDay-view fc-agenda-view" style=""><table class=""><thead class="fc-head"><tr><td class="fc-head-container fc-widget-header"><div class="fc-row fc-widget-header" style="border-right-width: 1px; margin-right: 14px;"><table class=""><thead><tr><th class="fc-axis fc-widget-header" style="width: 55px;">Service Provider</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="1"><span class="profileChar">&nbsp;A&nbsp;</span> <br>Admin</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="3"><span class="profileChar">&nbsp;P&nbsp;</span> <br>Pooja</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="5"><span class="profileChar">&nbsp;A&nbsp;</span> <br>Athrav</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="7"><span class="profileChar">&nbsp;R&nbsp;</span> <br>Ritu</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="8"><span class="profileChar">&nbsp;A&nbsp;</span> <br>Ankit</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="15"><span class="profileChar">&nbsp;N&nbsp;</span> <br>Neha</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="16"><span class="profileChar">&nbsp;A&nbsp;</span> <br>Alisha</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="17"><span class="profileChar">&nbsp;S&nbsp;</span> <br>Sanjana</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="18"><span class="profileChar">&nbsp;M&nbsp;</span> <br>Mayuri</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="19"><span class="profileChar">&nbsp;J&nbsp;</span> <br>Jayant</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="20"><span class="profileChar">&nbsp;K&nbsp;</span> <br>Kadambari</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="21"><span class="profileChar">&nbsp;S&nbsp;</span> <br>Samiksha</th><th class="fc-resource-cell" style="border-style:hidden;color:#00189a;  " data-resource-id="22"><span class="profileChar">&nbsp;P&nbsp;</span> <br>Pallavi</th></tr></thead></table></div></td></tr></thead><tbody class="fc-body"><tr><td class="fc-widget-content"><div class="fc-day-grid fc-unselectable"><div class="fc-row fc-week fc-widget-content" style="border-right-width: 1px; margin-right: 14px;"><div class="fc-bg"><table class=""><tbody><tr><td class="fc-axis fc-widget-content" style="width: 55px;"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="1"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="3"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="5"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="7"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="8"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="15"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="16"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="17"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="18"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="19"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="20"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="21"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="22"></td></tr></tbody></table></div><div class="fc-content-skeleton"><table><tbody><tr><td class="fc-axis" style="width:55px"></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div></div></div><hr class="fc-divider fc-widget-header"><div class="fc-scroller fc-time-grid-container" style="overflow: hidden scroll; height: 877.5px;"><div class="fc-time-grid fc-unselectable"><div class="fc-bg"><table class=""><tbody><tr><td class="fc-axis fc-widget-content" style="width: 55px;"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="1"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="3"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="5"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="7"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="8"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="15"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="16"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="17"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="18"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="19"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="20"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="21"></td><td class="fc-day fc-widget-content fc-sat fc-today " data-date="2026-02-07" data-resource-id="22"></td></tr></tbody></table></div><div class="fc-slats"><table class=""><tbody><tr data-time="10:00:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="10:15:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>10:15am</span></td><td class="fc-widget-content"></td></tr><tr data-time="10:30:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="10:45:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>10:45am</span></td><td class="fc-widget-content"></td></tr><tr data-time="11:00:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="11:15:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>11:15am</span></td><td class="fc-widget-content"></td></tr><tr data-time="11:30:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="11:45:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>11:45am</span></td><td class="fc-widget-content"></td></tr><tr data-time="12:00:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="12:15:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>12:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="12:30:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="12:45:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>12:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="13:00:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="13:15:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>1:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="13:30:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="13:45:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>1:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="14:00:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="14:15:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>2:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="14:30:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="14:45:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>2:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="15:00:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="15:15:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>3:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="15:30:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="15:45:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>3:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="16:00:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="16:15:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>4:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="16:30:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="16:45:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>4:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="17:00:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="17:15:00" class="changeColor"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>5:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="17:30:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="17:45:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>5:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="18:00:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="18:15:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>6:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="18:30:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="18:45:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>6:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="19:00:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="19:15:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>7:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="19:30:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="19:45:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>7:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="20:00:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="20:15:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>8:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="20:30:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="20:45:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>8:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="21:00:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="21:15:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>9:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="21:30:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="21:45:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>9:45pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="22:00:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="22:15:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>10:15pm</span></td><td class="fc-widget-content"></td></tr><tr data-time="22:30:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"></td><td class="fc-widget-content"></td></tr><tr data-time="22:45:00"><td class="fc-axis fc-time fc-widget-content" style="width: 55px;"><span>10:45pm</span></td><td class="fc-widget-content"></td></tr></tbody></table></div><hr class="fc-divider fc-widget-header" style="display:none"><div class="fc-content-skeleton"><table><tbody><tr><td class="fc-axis" style="width: 55px;"></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td><td><div class="fc-content-col"><div class="fc-event-container fc-helper-container"></div><div class="fc-event-container"></div><div class="fc-highlight-container"></div><div class="fc-bgevent-container"></div><div class="fc-business-container"></div><div class="fc-now-indicator fc-now-indicator-line" style="top: 1054.53px;"></div></div></td></tr></tbody></table><div class="fc-now-indicator fc-now-indicator-arrow" style="top: 1054.53px;"></div></div></div></div></td></tr></tbody></table></div></div></div>  
+		</div> 
+	</div>
+     
+	 
+     <script>
+         $(function(){ 
+	       searchSelectBox();            
+		   FullCalander(); 
+			
+				
+	   });
+
+		var scrollTime = moment().format("HH") + ":00:00";
+
+        function FullCalander(){ 
+        $('#calendar-full').fullCalendar({
+            schedulerLicenseKey: 'GPL-My-Project-Is-Open-Source',
+			groupByResource: true, 
+			minTime: "10:00:00",
+			maxTime: "23:00:00",
+			
+			scrollTime: scrollTime,
+			defaultView: 'agendaDay',
+		    slotDuration: '00:15:00',
+			nowIndicator: 'true',
+			navLinks: true, 
+            slotLabelInterval: 15,   
+			editable: true,
+			selectable: true,
+			resizable: true,
+			eventLimit: true, // allow "more" link when too many events
+			header: {
+				left: 'prev,next',
+				center: 'title',
+				right: 'agendaDay,agendaWeek'
+			},
+			resources: [ 
+				{ id: '1', title: 'Admin'},{ id: '3', title: 'Pooja'},{ id: '5', title: 'Athrav'},{ id: '7', title: 'Ritu'},{ id: '8', title: 'Ankit'},{ id: '15', title: 'Neha'},{ id: '16', title: 'Alisha'},{ id: '17', title: 'Sanjana'},{ id: '18', title: 'Mayuri'},{ id: '19', title: 'Jayant'},{ id: '20', title: 'Kadambari'},{ id: '21', title: 'Samiksha'},{ id: '22', title: 'Pallavi'},			],
+			eventAfterAllRender: function(view){
+                if(view.name=='agendaDay'){
+                    if($('.fc-time-grid-event').length>0){
+                        var renderedEvents = $('div.fc-event-container a');
+                        var firstEventOffsetTop = ((renderedEvents&&renderedEvents.length>0)?renderedEvents[0].offsetTop:0);
+                        $('div.fc-scroller').animate({
+                            scrollTop: firstEventOffsetTop+'px'
+                        }, 2000);
+                    }
+                }            
+            },
+            events: {
+                url: CDN+'ajax/fetchAppEvents?app_status=',
+                method: 'POST',
+                beforeSend:function(){ $(".line-loader").show(); },
+                success:function(){ $(".line-loader").hide(); },
+                error: function() { alert('there was an error while fetching events!'); }, 
+              },
+            eventClick: function(info) { 
+                $('#appModal').removeAttr('style');
+                $('#appModal').find('.modal-dialog').removeAttr('style');
+                $('#appModal').find('.app-modal-content').removeAttr('style');
+                $('#appModal').find('.modal-dialog').attr('style',"max-width: 500px;margin: 7.75rem auto;");
+                	$.ajax({
+                					url: CDN+"appointment?modal_key=app_modal",
+                					type: 'GET',
+                					dataType:'JSON',
+                					data: {app_id:info.app_id,ai_id:info.id}, 
+                					success: function(data){
+            					    	if(data){
+            					    	    if(data.error==1){
+													$('#appModal').modal('hide'); 
+            						            notif({
+                                    				msg: data.msg,
+                                    				type: "error",
+                                    				position: "center"
+                                    			});
+            					    	    }else{
+                                                $('#appModal').modal('show'); 
+                    					    	  var start_time = data.serv_start_time;
+                                                  var end_time   = data.serv_end_time; 
+                                                  var diff       =  new Date(end_time) - new Date( start_time);  
+                    					    	 $('.appModalTitle').html(data.title);
+                    					    	 $('.serv').html(data.serv);
+                    					    	 $('.beau').html(data.beau);
+                    					    	 var serv_start_time = moment(data.serv_start_time.split(' ')[1], 'hh:mm:ss').format('hh:mm A');
+                    					    	 var serv_end_time = moment(data.serv_end_time.split(' ')[1], 'hh:mm:ss').format('hh:mm A');
+                    					    	 $('.tim').html(serv_start_time+" - "+serv_end_time); 
+                    					    	 $('.timd').html(diff / (60 * 1000) + " Mins"); 
+                    					    	 $('#appModal').find('.modal-footer').find('.whatsUrlButton').remove();
+                    					    	 $('#appModal').find('.modal-footer').append(data.whatsUrl);
+                    					    	 $('#appModal').find('.modal-footer').find('.walletUrlButton').remove();
+                    					    	 $('#appModal').find('.modal-footer').append(data.walletUrl);
+                    					    	 
+                    					    	 $('.modal_app_eid').attr('eid',info.app_id);
+            					    	    }
+            					    	}
+                					},
+            						error: function (xhr, ajaxOptions, thrownError) {
+            						    notif({
+                                    				msg: "Something went wrong.",
+                                    				type: "warning",
+                                    				position: "center"
+                                    			});
+                                    	$("#loading-header").hide();		
+                					}
+								}); 
+            },
+            eventDrop: function(event,dayDelta,minuteDelta,allDay,revertFunc) {
+                var app_iid      = event.id;        
+                var staff_id=event.resourceId; 
+                var serv_start_time = event.start.format();
+                var serv_end_time   = event.end.format();
+                fullCalendarEventsChange(app_iid,staff_id,serv_start_time,serv_end_time,msg="");
+            },			
+            eventResize: function (event, dayDelta, minuteDelta, revertFunc, jsEvent, ui, view,info) {
+                var app_iid      = event.id;        
+                var staff_id=event.resourceId; 
+                var serv_start_time = event.start.format();
+                var serv_end_time   = event.end.format(); 
+    	    	var start_min = moment(serv_start_time.split('T')[1], 'hh:mm:ss').format('hh:mm A');
+    	    	var end_min   = moment(serv_end_time.split('T')[1], 'hh:mm:ss').format('hh:mm A');
+    	    	var diff       =  new Date(serv_start_time) - new Date( serv_end_time); 
+                var msg = "The duration for "+event.title.split("(")[0]+" service is changed from ("+event.title.split("(")[1]+" to ("+ Math.abs(diff / (60 * 1000)) +" mins) for "+event.customer_info+". Are you sure about this change?";
+                $(this).closest('a').find('.fc-title').html(event.title.split("(")[0] + "(" + Math.abs(diff / (60 * 1000)) + " mins)" );
+                 
+                
+                fullCalendarEventsChange(app_iid,staff_id,serv_start_time,serv_end_time,msg);
+            },
+			select: function(start, end, jsEvent, view, resource) {
+				// console.log(
+				// 	'select',
+				// 	start.format(),
+				// 	end.format(),
+				// 	resource ? resource.id : '(no resource)'
+				// );
+
+			},
+// 			validRange: function(nowDate){
+// 			return {start: nowDate} //to prevent anterior dates
+						
+// 			},
+
+			dayClick: function(date, jsEvent, view, resource) { 
+			    var staff_id =  resource.id;
+				record_edit(0,'appointment?select_date_time='+date.format()+'&staff_id='+staff_id,'formcal','','2','','','','','',true);
+				fullPageModal(); 
+			},
+			});   
+        	
+		     slotDuration(); 
+	        $('.fc-prev-button,.fc-next-button,.fc-agendaDay-button,.fc-agendaWeek-button').click(function(){
+               slotDuration();
+            });
+             $('.fc-left').append('<ul class="nav header-nav" style="padding:1px"><li class="nav-item dropdown header-option m-2" style="padding:0px"><a class="nav-link dropdown-toggle" style="padding:3px !important" data-toggle="dropdown" href="javascript:void(0)" role="button" aria-haspopup="true" aria-expanded="false"><i class="fe fe-info mr-2"></i>Appointtment Status</a><div class="dropdown-menu dropdown-menu-left" x-placement="bottom-start" style="position: absolute; will-change: transform; top: 0px; left: 0px; transform: translate3d(9px, 51px, 0px);"><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(\'\');">All <span class="badge pull-right" style="background-color:#ffffff">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(0);">Pending <span class="badge pull-right" style="background-color:#ff0000">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(3);">In Salon<span class="badge pull-right" style="background-color:#b7d968">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(4);">Job Started<span class="badge pull-right" style="background-color:#3f00ff">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(5);">Job Completed<span class="badge pull-right" style="background-color:#605e63">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(6);">Not Visited<span class="badge pull-right" style="background-color:#d611a5">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="javascript:void(0)" onclick="statusFilter(2);">Billed<span class="badge pull-right" style="background-color:#11f600">&nbsp;&nbsp;</span></a><a class="dropdown-item" href="#"></a> </div></li><label class="mt-1 mr-2 ml-1">Staff </label><select class="form-control staff_sel  selectEmp col-sm-5" name="employee_id[]" style="background-color:#FFF !important"><option value="">All</option><option value="1">Admin</option> <option value="3">Pooja</option> <option value="5">Athrav</option> <option value="7">Ritu</option> <option value="8">Ankit</option> <option value="15">Neha</option> <option value="16">Alisha</option> <option value="17">Sanjana</option> <option value="18">Mayuri</option> <option value="19">Jayant</option> <option value="20">Kadambari</option> <option value="21">Samiksha</option> <option value="22">Pallavi</option> </ul>');
+			 
+        } 
+         
+         
+        function fullCalendarEventsChange(app_iid,staff_id,serv_start_time,serv_end_time,msg){
+              swal({
+                        title: ((msg == "") ? "Are you sure about this change?" : msg), 
+                        type: "warning",
+                        showCancelButton: true,
+                        confirmButtonColor: '#32cafe',
+                        confirmButtonText: 'Yes',
+                        cancelButtonText: "No",
+                        closeOnConfirm: true,
+                        closeOnCancel: true
+                      },
+                      function(isConfirm) {
+        			    if(isConfirm){ 
+        				$.ajax({
+        					url: CDN+'appointment',
+        					type: 'GET',
+            				data:{id:app_iid,staff_id:staff_id,serv_start_time:serv_start_time,serv_end_time:serv_end_time,akey:'update_app_items'},
+                            dataType: "json",
+        					success: function(data,status){
+    						   
+                               if(data["success"]=="1"){ 
+        							setTimeout(function(){
+        							 swal(data["msg"] , "", "success");
+        							 fullCalReinitialize();
+        							},200);
+        							
+                                } 
+                                
+        					},
+        					error: function (xhr, ajaxOptions, thrownError) {
+                        			verify_session();
+        					}
+        				});  
+        			    }else{            
+                         fullCalReinitialize();
+        			    return false; }
+                    });
+        } 
+         
+        function fullCalReinitialize(){
+            $('#calendar-full').fullCalendar('destroy');
+             FullCalander(); 
+        } 
+         
+         
+        function slotDuration(){
+            var cnt = 1 ;
+	       $('.fc-axis').each(function(){ 
+	           if(cnt == 2 || cnt == 4){   
+	                $(this).find('span').remove();
+	               if(cnt == 4){  
+	                   cnt = 1; 
+	                    return true; 
+	               }
+	           } 
+	           cnt++; 
+	       });
+	       
+	        $('#calendar-full').find('th:first').text('Service Provider');
+
+        } 
+		
+        function open_cancelapp_modal(app_id){
+           $("#appModal").modal('hide');
+           $("#cancel_app").modal('show');
+           $('#cancel_app').removeAttr('style');
+            $('#cancel_app').find('.modal-dialog').removeAttr('style');
+            $('#cancel_app').find('.app-modal-content').removeAttr('style');
+            $('#cancel_app').find('.modal-dialog').attr('style',"max-width: 800px;margin: 5.75rem auto;");
+           $.ajax({
+					url: CDN+"appointment?modal_key=cancel_app",
+					type: 'GET', 
+					data: {app_id:app_id}, 
+					success: function(data){
+				    	if(data){
+				    	  $('.ca_body').html(data);
+				    	  $('.ca_body').parent().find('.modal-footer').html('<button type="button" class="btn btn-danger btn-sm modal_app_eid" data-dismiss="modal"  onClick="del_app('+app_id+')">Cancel</button>');
+				    	}
+					},
+					error: function (xhr, ajaxOptions, thrownError) {
+					    notif({
+                    				msg: "Something went wrong.",
+                    				type: "warning",
+                    				position: "center"
+                    			});
+                    	$("#loading-header").hide();		
+					}
+				}); 
+            
+       }
+         function del_app(app_id){ 
+           $.ajax({
+					url: CDN+"appointment?akey=del_app",
+					type: 'GET', 
+					data: {id:app_id}, 
+                    dataType: "json",
+					success: function(data){
+				    	if(data){ 
+				    	  notif({
+                				msg: data['msg'],
+                			    type: "custommsgSuccess",
+                				position: "right"
+                			});
+    					    load_content('appointment_cal');
+				    	}
+					},
+					error: function (xhr, ajaxOptions, thrownError) {
+					    notif({
+                    				msg: "Something went wrong.",
+                    				type: "warning",
+                    				position: "center"
+                    			}); 
+					}
+				}); 
+            
+       }
+		 
+		 
+		 $(document).ready(function(){
+				searchSelectBox();            
+		 })
+		 
+
+	   		
+     </script>
+     	<div class="modal fade" id="appModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+			<div class="modal-dialog" role="document"> 
+			    <div class="modal-content">
+					<div class="modal-header">
+						<h5 class="modal-title appModalTitle" id="exampleModalLabel"></h5>
+						<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+							<span aria-hidden="true">×</span>
+						</button>
+					</div>
+					<div class="modal-body">
+						<div class="row">
+							<div class="col-md-12">
+    							<div class="table-responsive push">
+									<table class="table table-bordered table-hover mb-0">
+										<tbody>
+										    <tr>
+        										<td class="text-left" style="width: 30%">Service
+        										</td><td style="width: 30%" class="text-center">:
+        										</td><td class="text-right serv" style="width: 40%"> 
+        									</td></tr>  
+										    <tr>
+        										<td class="text-left" style="width: 30%">Beautician
+        										</td><td style="width: 30%" class="text-center">:
+        										</td><td class="text-right beau" style="width: 40%"> 
+        									</td></tr>  
+										    <tr>
+        										<td class="text-left" style="width: 30%">Time
+        										</td><td style="width: 30%" class="text-center">:
+        										</td><td class="text-right tim" style="width: 40%"> 
+        									</td></tr>  
+										    <tr>
+        										<td class="text-left" style="width: 30%">Time Duration
+        										</td><td style="width: 30%" class="text-center">:
+        										</td><td class="text-right timd" style="width: 40%"> 
+        									</td></tr> 
+										</tbody>
+									</table>
+								</div>
+							</div> 
+						</div> 
+					</div>
+					<div class="modal-footer">
+					    <button type="button" class="btn btn-danger btn-sm modal_app_eid" data-dismiss="modal" onclick="open_cancelapp_modal($(this).attr('eid'));">Cancel Appointment</button>
+						<button type="button" class="btn btn-secondary btn-sm modal_app_eid" data-dismiss="modal" onclick="record_edit($(this).attr('eid'),'appointment','formcal','','','','','','','',true);fullPageModal();">Edit</button>
+						<button type="button" class="btn btn-success btn-sm modal_app_eid" data-dismiss="modal" onclick="record_edit($(this).attr('eid'),`billing`,`form`,'','','convert_to_bill_cal','','','','',true);fullPageModal();">Checkout</button>
+					</div>
+				</div>
+			</div>
+		</div>
+        <div class="modal fade" id="cancel_app" tabindex="-1" role="dialog" aria-labelledby="exampleca" aria-hidden="true">
+			<div class="modal-dialog" role="document"> 
+			    <div class="modal-content">
+					<div class="modal-header">
+						<h5 class="modal-title" id="exampleca">Cancel Appointment</h5>
+						<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+							<span aria-hidden="true">×</span>
+						</button>
+					</div>
+					<div class="modal-body ca_body">
+						  
+					</div>
+					<div class="modal-footer">
+					    
+					</div>
+				</div>
+			</div>
+		</div>
+		<style>
+    	    .modal-dialog{
+    	        margin: auto;
+    	        width: 70%;
+    	    } 
+	    </style>
+		
+		<script>
+		  $(function(){ 
+				
+				var rowId = $(".fc-slats table tr").attr("data-time");
+				var currtime=new Date($.now());
+				var now = new Date(Date.now());
+				var formatted = now.getHours()+":"+now.getMinutes()+":"+now.getSeconds();
+					$(".fc-slats table tr").each(function(){
+					    // alert($(this).attr("data-time"));
+						// alert(formatted);
+						var fctime=$(this).attr("data-time");
+						// alert(fctime);
+						if(fctime <= formatted){
+						$(this).addClass("changeColor");						
+						}
+				})
+				
+				$('html body #calendar-full').stop().scrollTop($('.changeColor').offset().top);
+				// alert(rowId);
+					
+				// var emp = $('.selectEmp').val();
+					// empsFilter(emp);	
+					
+					$('.selectEmp').on('change',function(){
+					var empid =  $(this).val();
+					empsFilter(empid);				
+				});
+	   });
+	   
+	   function statusFilter(status=""){
+	       var empids = $('.selectEmp').val();
+		    load_calender('appointment_cal',empids,status);
+	   }
+	   
+	   	   function empsFilter(empids){ 
+		    load_calender('appointment_cal',empids,"");
+		   
+				// alert(empids);
+					// $.ajax({
+						// url: CDN+"appointment_cal?akey=empFilter&ids="+empids,
+						// type: 'GET', 	
+						// success: function(data){
+					// alert(data);
+					// }
+				// });     
+       }
+		</script>
+      </div>
+
+    
+    
+        
+        <!-- [ Footer ] start -->
+        
+        <!-- [ Footer ] end -->
+    </main>
+    <!--! ================================================================ !-->
+    <!--! [End] Main Content !-->
+    <!--! ================================================================ !-->
+    <!--! ================================================================ !-->
+    <!--! BEGIN: Theme Customizer !-->
+    <!--! ================================================================ !-->
+
+    <!--! ================================================================ !-->
+    <!--! [End] Theme Customizer !-->
+    <!--! ================================================================ !-->
+    <!--! ================================================================ !-->
+    <!--! Footer Script !-->
+    <!--! ================================================================ !-->
+    <!--! BEGIN: Vendors JS !-->
+    <script src="assets/vendors/js/vendors.min.js"></script>
+    <!-- vendors.min.js {always must need to be top} -->
+    <script src="assets/vendors/js/daterangepicker.min.js"></script>
+    <script src="assets/vendors/js/apexcharts.min.js"></script>
+    <script src="assets/vendors/js/circle-progress.min.js"></script>
+    <!--! END: Vendors JS !-->
+    <!--! BEGIN: Apps Init  !-->
+    <script src="assets/js/common-init.min.js"></script>
+    <script src="assets/js/dashboard-init.min.js"></script>
+    <!--! END: Apps Init !-->
+    <!--! BEGIN: Theme Customizer  !-->
+    <script src="assets/js/theme-customizer-init.min.js"></script>
+    <!--! END: Theme Customizer !-->
+</body>
+
+</html>

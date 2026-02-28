@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="keyword" content="" />
+    <meta name="author" content="flexilecode" />
+    <!--! The above 6 meta tags *must* come first in the head; any other head content must come *after* these tags !-->
+    <!--! BEGIN: Apps Title-->
+    <title>KCOZM SALON</title>
+    <!--! END:  Apps Title-->
+    <!--! BEGIN: Favicon-->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/k-fevi.png" />
+    <!--! END: Favicon-->
+    <!--! BEGIN: Bootstrap CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+    <!--! END: Bootstrap CSS-->
+    <!--! BEGIN: Vendors CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/vendors.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/daterangepicker.min.css" />
+    <!--! END: Vendors CSS-->
+    <!--! BEGIN: Custom CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css"/>
+    <!--! END: Custom CSS-->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<!--Body Start-->
+
+<body>
+    <!--! ================================================================ !-->
+    <!--! [Start] Navigation Manu !-->
+    <!--! ================================================================ !-->
+    <nav class="nxl-navigation">
+        <div class="navbar-wrapper">
+            <div class="m-header">
+                <a href="index.html" class="b-brand">
+                    <!-- ========   change your logo hear   ============ -->
+                    <img src="assets/images/Final Logo Kcozm PNG.png" class="logo logo-lg" height="70" width="200" />
+                    <img src="assets/images/k-fevi.png" alt="" class="logo logo-sm"  height="55" width="30" />
+                </a>
+            </div>
+
+
+            <div class="navbar-content">
+                <ul class="nxl-navbar">
+
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="index.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="fa-solid fa-calculator "></i></span>
+                            <span class="nxl-mtext ">Billing</span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascript:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-unity"></i></span>
+                            <span class="nxl-mtext ">Admin's Master</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                         <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="Role-manegment.html">Role Management</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="Branch.html">Branch </a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="user-registration.html">User registration</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="enquiry.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="fa-solid fa-circle-info"></i></span>
+                            <span class="nxl-mtext">Enquiry</span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="Appointment-Calender.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-calendar-week"></i></span>
+                            <span class="nxl-mtext">Appointment Calender</span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="Appointment.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-calendar2-check"></i></span>
+                            <span class="nxl-mtext">Appointment </span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascript:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-kanban"></i></span>
+                            <span class="nxl-mtext">Manage</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                        <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="manage-services.html">Service</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="manage-package.html">Package</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="manage-courses.html">Courses</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="manage-Membership.html">Membership</a></li>
+                            <li class="nxl-item"><a class="nxl-link" href="manage-coupon.html">Coupon</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascripti:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-pie-chart"></i></span>
+                            <span class="nxl-mtext">Masters</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                        <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="masters-clientmanagement.html">Client
+                                    Management</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="Expense.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-currency-rupee"></i></span>
+                            <span class="nxl-mtext">Expenses </span>
+                        </a>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascript:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-clipboard"></i></span>
+                            <span class="nxl-mtext">Inventory</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                        <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="Inventory-productmenu.html">Product Menu</a>
+                            </li>
+
+                        </ul>
+                    </li>
+
+                    <li class="nxl-item nxl-hasmenu">
+                        <a href="javascript:void(0)" class="nxl-link">
+                            <span class="nxl-micon"><i class="bi bi-card-checklist"></i></span>
+                            <span class="nxl-mtext">HR</span><span class="nxl-arrow"><i
+                                    class="feather-chevron-right"></i></span>
+                        </a>
+                        <ul class="nxl-submenu">
+                            <li class="nxl-item"><a class="nxl-link" href="Attendence1.html">Attendence </a></li>
+
+                        </ul>
+                    </li>
+
+            </div>
+        </div>
+    </nav>
+
+    <!--! ================================================================ !-->
+    <!--! [End]  Navigation Manu !-->
+    <!--! ================================================================ !-->
+    <!--! ================================================================ !-->
+    <!--! [Start] Header !-->
+    <!--! ================================================================ !-->
+    <header class="nxl-header">
+        <div class="header-wrapper">
+            <!--! [Start] Header Left !-->
+            <div class="header-left d-flex align-items-center gap-4">
+                <!--! [Start] nxl-head-mobile-toggler !-->
+                <a href="javascript:void(0);" class="nxl-head-mobile-toggler" id="mobile-collapse">
+                    <div class="hamburger hamburger--arrowturn">
+                        <div class="hamburger-box">
+                            <div class="hamburger-inner"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="d-flex order-lg-2 ml-auto header-rightmenu  mt-2">
+                    <div class="nav navbar-nav header-nav">
+
+                        <h4 class="text-center">
+                            <b>Kozm the unisex salon</b>
+                        </h4>
+                        <h6 class="text-center">
+                            <b>Account expires on 24th February 2026 </b>
+                        </h6>
+                    </div>
+                </div>
+                <!--! [Start] nxl-head-mobile-toggler !-->
+                <!--! [Start] nxl-navigation-toggle !-->
+                <div class="nxl-navigation-toggle">
+                    <a href="javascript:void(0);" id="menu-mini-button">
+                        <i class="feather-align-left"></i>
+                    </a>
+                    <a href="javascript:void(0);" id="menu-expend-button" style="display: none">
+                        <i class="feather-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!--! [Start] Header Right !-->
+            <div class="header-right ms-auto">
+                <div class="d-flex align-items-center">
+                    <div class="dropdown nxl-h-item nxl-header-search">
+                        <a href="Quick-bill.html"><button type="button" id="quick-bill" onclick="load_content('billing',1);"
+                            class="btn btn-primary btn-xs" style="margin-top:8px;">QUICK BILL</button></a>
+                    </div>
+
+                    <div class="nxl-h-item d-none d-sm-flex">
+                        <div class="full-screen-switcher">
+                            <a href="javascript:void(0);" class="nxl-head-link me-0"
+                                onclick="$('body').fullScreenHelper('toggle');">
+                                <i class="feather-maximize maximize"></i>
+                                <i class="feather-minimize minimize"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="dropdown nxl-h-item">
+                        <a class="nxl-head-link me-3" data-bs-toggle="dropdown" href="" role="button"
+                            data-bs-auto-close="outside">
+                            <i class="feather-bell"></i>
+                            <span class="badge bg-danger nxl-h-badge"></span>
+                        </a>
+                    </div>
+
+                    <div class="dropdown nxl-h-item">
+                        <a href="javascript:void(0);" data-bs-toggle="dropdown" role="button"
+                            data-bs-auto-close="outside">
+                            <img src="assets/images/user1.jpg" alt="user-image" class="img-fluid user-avtar me-0" />
+                        </a>
+
+                        <div class="dropdown-menu dropdown-menu-end nxl-h-dropdown nxl-user-dropdown">
+                            <div class="dropdown-header">
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/images/avatar/1.png" alt="user-image"
+                                        class="img-fluid user-avtar" />
+
+                                    <div>
+                                        <h6 class="text-dark mb-0">Sagar</h6>
+                                        <span class="fs-12 fw-medium text-muted">beauticion</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dropdown"></div>
+                            <a href="./auth-login-minimal.html" class="dropdown-item">
+                                <i class="feather-log-out"></i>
+                                <span>Logout</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--! [End] Header Right !-->
+        </div>
+    </header>
+
+
+
+    <div class="table-responsive">
+        <!--<a class="btn btn-app btn-indigo mr-2 mt-1 mb-1" onClick="tableToExcel('excel','food_menu','Menu');">
+					<i class="fa fa-file-excel-o" data-toggle="tooltip" title="fa fa-file-excel-o"></i> Excel
+				</a>-->
+        <!--<a class="btn btn-app btn-indigo mr-2 mt-1 mb-1" onClick="tableToExcel('pdf','food_menu','Menu');">
+					<i class="fa fa-file-pdf-o" data-toggle="tooltip" title="fa fa-file-pdf-o"></i> PDF
+				</a>-->
+
+    </div>
+
+    </div>
+    </div>
+    <!--! ================================================================ !-->
+    <!--! [End] Header !-->
+    <!--! ================================================================ !-->
+    <!--! ================================================================ !-->
+    <!--! [Start] Main Content !-->
+    <!--! ================================================================ !-->
+    <main class="nxl-container">
+
+        <div class="nxl-content">
+            <!-- [ page-header ] start -->
+            <div class="page-header mainhead">
+                <div class="page-header-left d-flex align-items-center">
+                    <div class="card-header custom-header">
+                        <h4 class="card-title">Manage Bill Details</h4>
+                    </div>
+
+                </div>
+                <div class="page-header-right ms-auto">
+                    <div class="page-header-right-items">
+                        <div class="d-flex align-items-center gap-2 page-header-right-items-wrapper">
+                            <a href="Quick-bill.html"><button onclick="load_content('billing',1);"
+                                class="btn btn-icon btn-primary btn-danger btn-sm pull-right an">
+                                <i class="fa fa-plus"></i> Add New
+                            </button></a>
+
+                            <a href="https://www.youtube.com/watch?v=YFOVXa5cDVY" target="_blank"
+                                class="btn btn-icon btn-success btn-sm pull-left htu">HOW TO USE</a>
+
+
+
+                        </div>
+                    </div>
+                    <div class="d-md-none d-flex align-items-center">
+                        <a href="javascript:void(0)" class="page-header-right-open-toggle">
+                            <i class="feather-align-right fs-20"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- [ Main Content ] start -->
+            <div class="card-body">
+                <div class="row mb-4">
+                    <div class="col-sm-3">
+                        <label for="table_name" class="text-dark">Filters</label>
+                        <div class="input-group">
+                            <select class="form-control selectpicker ng-valid ng-dirty filtersexp">
+                                <option value="today">Today</option>
+                                <option value="yesterday">Yesterday</option>
+                                <option value="last7">Last 7 days</option>
+                                <option value="last30">Last 30 days</option>
+                                <option value="month">This month</option>
+                                <option value="lastmonth">Last month</option>
+                                <option value="custom">Custom range</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-sm-3" id="fetch_btn">
+                        <label for="table_name" class="text-dark"></label>
+                        <div class="input-group mt-1">
+                            <input class="form-control" type="text" name="searchText" id="searchText"
+                                placeholder="Search">
+                        </div>
+                    </div>
+                    <div class="col-sm-3" id="fetch_btn">
+                        <label for="table_name" class="text-dark"></label>
+                        <div class="input-group mt-1">
+                            <a class="btn btn-app btn-success mr-2 mt-1 mb-1" onclick="process_datatable();">
+                                Fetch
+                            </a> &nbsp;
+                            <a class="btn btn-app btn-warning mr-2 mt-1 mb-1"
+                                onclick="$('#searchText').val('');process_datatable();">
+                                Clear
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="table-responsive">
+                    <!--<a class="btn btn-app btn-indigo mr-2 mt-1 mb-1" onClick="tableToExcel('excel','food_menu','Menu');">
+					<i class="fa fa-file-excel-o" data-toggle="tooltip" title="fa fa-file-excel-o"></i> Excel
+				</a>-->
+                    <!--<a class="btn btn-app btn-indigo mr-2 mt-1 mb-1" onClick="tableToExcel('pdf','food_menu','Menu');">
+					<i class="fa fa-file-pdf-o" data-toggle="tooltip" title="fa fa-file-pdf-o"></i> PDF
+				</a>-->
+                    <div id="item-table_wrapper" class="dataTables_wrapper dt-bootstrap4 no-footer">
+                        <div class="row">
+                            <div class="col-sm-12 col-md-6">
+                                <div class="dataTables_length" id="item-table_length"><label>Show <select
+                                            name="item-table_length" aria-controls="item-table"
+                                            class="custom-select custom-select-sm form-control form-control-sm">
+                                            <option value="10">10</option>
+                                            <option value="25">25</option>
+                                            <option value="50">50</option>
+                                            <option value="100">100</option>
+                                        </select> entries</label></div>
+                            </div>
+                            <div class="col-sm-12 col-md-6"></div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-12">
+                                <table id="item-table"
+                                    class="table table-striped table-bordered text-nowrap w-100 no-footer dataTable"
+                                    role="grid" aria-describedby="item-table_info" style="width: 1257px;">
+                                    <thead>
+                                        <tr role="row">
+                                            <th class="sorting_asc sorting_disabled" tabindex="0"
+                                                aria-controls="item-table" rowspan="1" colspan="1" aria-sort="ascending"
+                                                aria-label="Date of bill: activate to sort column descending"
+                                                style="width: 81.2px;">Date of bill</th>
+                                            <th class="sorting_disabled" tabindex="0" aria-controls="item-table"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Client name: activate to sort column ascending"
+                                                style="width: 127.2px;">Client name</th>
+                                            <th class="sorting_disabled" tabindex="0" aria-controls="item-table"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Gender: activate to sort column ascending"
+                                                style="width: 51.2px;">Gender</th>
+                                            <th class="sorting_disabled" tabindex="0" aria-controls="item-table"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Bill Items: activate to sort column ascending"
+                                                style="width: 405.2px;">Bill Items</th>
+                                            <th class="sorting_disabled" tabindex="0" aria-controls="item-table"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Amount: activate to sort column ascending"
+                                                style="width: 55.2px;">Amount</th>
+                                            <th class="sorting_disabled" tabindex="0" aria-controls="item-table"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Billed By: activate to sort column ascending"
+                                                style="width: 51.2px;">Billed By</th>
+                                            <th class="sorting_disabled" tabindex="0" aria-controls="item-table"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Remark: activate to sort column ascending"
+                                                style="width: 51.2px;">Remark</th>
+                                            <th class="sorting_disabled" tabindex="0" aria-controls="item-table"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Rating: activate to sort column ascending"
+                                                style="width: 46.2px;">Rating</th>
+                                            <th class="sorting_disabled" tabindex="0" aria-controls="item-table"
+                                                rowspan="1" colspan="1"
+                                                aria-label="Action: activate to sort column ascending"
+                                                style="width: 148px;">Action</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr role="row" class="odd">
+                                            <td>2026-02-09 19:58:40</td>
+                                            <td>Bakuli mam</td>
+                                            <td>-Female</td>
+                                            <td>EYEBROWS - FEMALE, CHIN / FOREHEAD / LOWERLIPS /UPPERLIPS - FEMALE, BLOW
+                                                DRY ONLY - FEMALE</td>
+                                            <td>300</td>
+                                            <td>Admin</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4407,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=0307fec2cef6aec340b8426490977ef0"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+917057148636&amp;text=Hi+Bakuli+mam%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3D0307fec2cef6aec340b8426490977ef0%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="even">
+                                            <td>2026-02-09 19:43:39</td>
+                                            <td>Likhesh</td>
+                                            <td>-Male</td>
+                                            <td>MENS HAIR CUT - MALE, BEARD STYLING / SHAVING - MALE</td>
+                                            <td>400</td>
+                                            <td>Admin</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4406,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=ae87a54e183c075c494c4d397d126a66"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+919637974514&amp;text=Hi+Likhesh%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3Dae87a54e183c075c494c4d397d126a66%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="odd">
+                                            <td>2026-02-09 19:34:01</td>
+                                            <td>ARCHANA </td>
+                                            <td>-Female</td>
+                                            <td>EYEBROWS - FEMALE, CHIN / FOREHEAD / LOWERLIPS /UPPERLIPS - FEMALE</td>
+                                            <td>100</td>
+                                            <td>Admin</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4405,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=bd470ca955d9497bbcb808e59952fffc"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+917058299416&amp;text=Hi+ARCHANA+%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3Dbd470ca955d9497bbcb808e59952fffc%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="even">
+                                            <td>2026-02-09 18:42:27</td>
+                                            <td>Pratik Banabakode</td>
+                                            <td>-Male</td>
+                                            <td>NEOPLEX HAIR TREATMENT, Cabelo Chave Neoplex Shampoo, Cabelo Chave
+                                                Neoplex Mask</td>
+                                            <td>6500</td>
+                                            <td>Admin</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4404,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=3d8e03e8b133b16f13a586f0c01b6866"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+918055270063&amp;text=Hi+Pratik+Banabakode%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3D3d8e03e8b133b16f13a586f0c01b6866%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="odd">
+                                            <td>2026-02-09 16:41:37</td>
+                                            <td>Shubham Shahu</td>
+                                            <td>-Male</td>
+                                            <td>CLEANUP O3+ WHITENING LUXURY</td>
+                                            <td>1500</td>
+                                            <td>Alisha</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4403,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=702cafa3bb4c9c86e4a3b6834b45aedd"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+919309125905&amp;text=Hi+Shubham+Shahu%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3D702cafa3bb4c9c86e4a3b6834b45aedd%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="even">
+                                            <td>2026-02-09 16:21:21</td>
+                                            <td>Sonali bhoyar</td>
+                                            <td>-Female</td>
+                                            <td>ROOT TOUCH UP (AMMONIA FREE) - FEMALE</td>
+                                            <td>1400</td>
+                                            <td>Alisha</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4402,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=19485224d128528da1602ca47383f078"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+917972581513&amp;text=Hi+Sonali+bhoyar%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3D19485224d128528da1602ca47383f078%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="odd">
+                                            <td>2026-02-09 15:45:10</td>
+                                            <td>Akansha bhagat</td>
+                                            <td>-Female</td>
+                                            <td>EYEBROWS - FEMALE</td>
+                                            <td>50</td>
+                                            <td>Alisha</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4401,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=2120606d6a751a93e392b46d945bba9d"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+917057231569&amp;text=Hi+Akansha+bhagat%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3D2120606d6a751a93e392b46d945bba9d%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="even">
+                                            <td>2026-02-09 15:38:56</td>
+                                            <td>Dhanashree</td>
+                                            <td>-Female</td>
+                                            <td>NEOPLEX HAIR TREATMENT, Cabelo Chave Neoplex Shampoo, Cabelo Chave
+                                                Neoplex Mask</td>
+                                            <td>6500</td>
+                                            <td>Alisha</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4400,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=3ce3bd7d63a2c9c81983cc8e9bd02ae5"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+919665802466&amp;text=Hi+Dhanashree%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3D3ce3bd7d63a2c9c81983cc8e9bd02ae5%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="odd">
+                                            <td>2026-02-09 14:09:11</td>
+                                            <td>Harshada</td>
+                                            <td>-Female</td>
+                                            <td>BLOW DRY ONLY - FEMALE, SHAMPOO AND CONDITIONING WITH NATURAL STYLING -
+                                                FEMALE, Hairwash</td>
+                                            <td>800</td>
+                                            <td>Alisha</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4399,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=bdbca288fee7f92f2bfa9f7012727740"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+917507410088&amp;text=Hi+Harshada%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3Dbdbca288fee7f92f2bfa9f7012727740%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                        <tr role="row" class="even">
+                                            <td>2026-02-09 13:14:35</td>
+                                            <td>Dnyaneshwar Chinchore</td>
+                                            <td>-Male</td>
+                                            <td>MENS HAIR CUT - MALE</td>
+                                            <td>100</td>
+                                            <td>Alisha</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td> <a href="javascript:void(0)" data-toggle="tooltip" title=""
+                                                    class="btn btn-success btn-sm" data-original-title="View"
+                                                    onclick="record_edit(4397,'billing','vform');fullPageModal()"><i
+                                                        class="fa fa-eye"></i></a> <a target="_blank"
+                                                    href="print-bill?bid=402b0702500cd47ff36e689465afd783"
+                                                    class="btn btn-info btn-sm" title="Print">Bill print (thermal)</a>
+                                                <a href="whatsapp://send?phone=+919970058523&amp;text=Hi+Dnyaneshwar+Chinchore%2C+Please+download+your+invoice+from+the+given+URL+-+https%3A%2F%2Fin.salonwings.com%2Fkozm%2Fprint-bill%3Fbid%3D402b0702500cd47ff36e689465afd783%0D%0AThank+you+for+visiting+%27Kozm+The+Salon%27%21%F0%9F%8C%B8%0D%0AWe+hope+you+loved+your+experience.+Could+you+please+take+a+moment+to+leave+us+a+Google+review%3F+It+really+helps+us+grow%21+%F0%9F%99%8F%0D%0A%F0%9F%91%89+https%3A%2F%2Fg.page%2Fr%2FCTE74t0ZFb0FEBM%2Freview%0D%0AThank+you+for+your+support%21+%F0%9F%92%96%0D%0AIf+you+have+Any+suggestions+for+improvement+Or+any+Complaint+Please+let+us+know+on+8793420608.&amp;app_absent=0"
+                                                    class="btn btn-success btn-sm" title="Whats App Bill"><i
+                                                        class="fa fa-whatsapp"></i></a></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-12 col-md-5">
+                                <div class="dataTables_info" id="item-table_info" role="status" aria-live="polite">
+                                    Showing 1 to 10 of 13 entries</div>
+                            </div>
+                            <div class="col-sm-12 col-md-7">
+                                <div class="dataTables_paginate paging_simple_numbers" id="item-table_paginate">
+                                    <ul class="pagination">
+                                        <li class="paginate_button page-item previous disabled"
+                                            id="item-table_previous"><a href="#" aria-controls="item-table"
+                                                data-dt-idx="0" tabindex="0" class="page-link">Previous</a></li> &nbsp;&nbsp;
+                                        <li class="paginate_button page-item active"><a href="#"
+                                                aria-controls="item-table" data-dt-idx="1" tabindex="0"
+                                                class="page-link">1</a></li>&nbsp;
+                                        <li class="paginate_button page-item "><a href="#" aria-controls="item-table"
+                                                data-dt-idx="2" tabindex="0" class="page-link">2</a></li>&nbsp;&nbsp;
+                                        <li class="paginate_button page-item next" id="item-table_next"><a href="#"
+                                                aria-controls="item-table" data-dt-idx="3" tabindex="0"
+                                                class="page-link">Next</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- [ Main Content ] end -->
+
+
+            </div>
+
+
+
+
+            <!-- [ Footer ] start -->
+
+            <!-- [ Footer ] end -->
+    </main>
+    <!--! ================================================================ !-->
+    <!--! [End] Main Content !-->
+    <!--! ================================================================ !-->
+    <!--! ================================================================ !-->
+    <!--! BEGIN: Theme Customizer !-->
+    <!--! ================================================================ !-->
+
+    <!--! ================================================================ !-->
+    <!--! [End] Theme Customizer !-->
+    <!--! ================================================================ !-->
+    <!--! ================================================================ !-->
+    <!--! Footer Script !-->
+    <!--! ================================================================ !-->
+    <!--! BEGIN: Vendors JS !-->
+    <script src="assets/vendors/js/vendors.min.js"></script>
+    <!-- vendors.min.js {always must need to be top} -->
+    <script src="assets/vendors/js/daterangepicker.min.js"></script>
+    <script src="assets/vendors/js/apexcharts.min.js"></script>
+    <script src="assets/vendors/js/circle-progress.min.js"></script>
+    <!--! END: Vendors JS !-->
+    <!--! BEGIN: Apps Init  !-->
+    <script src="assets/js/common-init.min.js"></script>
+    <script src="assets/js/dashboard-init.min.js"></script>
+    <!--! END: Apps Init !-->
+    <!--! BEGIN: Theme Customizer  !-->
+    <script src="assets/js/theme-customizer-init.min.js"></script>
+    <!--! END: Theme Customizer !-->
+</body>
+
+</html>

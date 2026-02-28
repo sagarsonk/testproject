@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="keyword" content="" />
+    <meta name="author" content="flexilecode" />
+    <!--! The above 6 meta tags *must* come first in the head; any other head content must come *after* these tags !-->
+    <!--! BEGIN: Apps Title-->
+    <title>KOZ'M SALON</title>
+    <!--! END:  Apps Title-->
+    <!--! BEGIN: Favicon-->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/k-fevi.png" />
+    <!--! END: Favicon-->
+    <!--! BEGIN: Bootstrap CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+    <!--! END: Bootstrap CSS-->
+    <!--! BEGIN: Vendors CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/vendors.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/daterangepicker.min.css" />
+    <!--! END: Vendors CSS-->
+    <!--! BEGIN: Custom CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+    <!--! END: Custom CSS-->
+    <link rel="stylesheet" type="style.css" href="style.css">
+
+</head>
+
+<!--Body Start-->
+
+<body>
+    <div class="card ">
+        <div class="card-header mainhead">
+            <h3 class="mb-0 card-title" >New Appointment</h3>
+        </div>
+        <div class="line-loader-auto" style="display:none">
+            <div class="progress progress-xs mt-0" style="height:0.15rem;">
+                <div class="progress-bar progress-xs progress-bar-indeterminate bg-purple"></div>
+            </div>
+        </div>
+        <div class="card-body">
+            <form id="menu-form-app" enctype="multipart/form-data">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <div class="card card-pricing2 shadow">
+                            <span
+                                class="h6 w-60 mx-auto px-4 py-1 rounded-bottom bg-info text-white text-center ">Client
+                                Input</span>
+                            <div class="p-2">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-sm-6">
+                                        <div class="form-group" id="autocompleteappContact">
+                                            <div class="form-group">
+                                                <label class="">Enter client contact or name</label>
+                                                <div class="input-group">
+                                                    <span class="input-group-append">
+                                                        <button class="btn btn-primary" type="button">+91</button>
+                                                    </span> <input type="text"
+                                                        class="form-control contact_number ui-autocomplete-input"
+                                                        id="contact_number" name="contact_number"
+                                                        placeholder="Contact or Number" value="" required=""
+                                                        autocomplete="off">
+                                                    <input type="hidden" name="customer_id" id="customer_id" value="0">
+                                                    <small class="invalid-feedback">This filed required.</small>
+                                                </div>
+                                                <input type="hidden" class="form-control" id="app_eid" name="id"
+                                                    value="0">
+                                                <span id="show_app_add_new">
+                                                </span>
+                                                <span id="show_wallet_update">
+                                                </span>
+                                            </div>
+                                            <ul id="ui-id-2" tabindex="0"
+                                                class="ui-menu ui-widget ui-widget-content ui-autocomplete ui-front"
+                                                style="display: none;"></ul>
+                                        </div>
+
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-sm-6">
+                                        <div class="form-group" id="autocompleteContact">
+                                            <div class="form-group">
+                                                <label for="contact_number">Date</label>
+                                                <input type="date" class="form-control app_date" name="app_date"
+                                                    placeholder="Bill date" value="2026-02-12" required=""
+                                                    min="2026-02-12">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <input type="hidden" class="staff_id_cal" value="0">
+                                    <!--<div class="col-lg-2 col-md-4 col-sm-6">
+                                        <div class="form-group">
+                                                <label for="bill_type">Order type</label>
+                                                <select class="form-control" name="bill_type" id="bill_type">
+        										                                                </select>
+                                        </div>
+                                    </div>-->
+                                    <div class="address">
+
+                                    </div>
+                                    <!--<div class="col-lg-2 col-md-4 col-sm-12">
+        								<div class="form-group">
+        								<label for="table_name">Table name</label> <br>
+        								         												<a onclick="record_edit(0,'billing','tables_reservation_form','','_3',,$('#tt').val(),$('#dor').val());$('.modal').css({'z-index':'10000','width':'100%','margin-left':'0px'});$('.modal').find('.modal-dialog').css({'margin-top':'0px','margin-left':'0px'})" class="btn btn-app btn-primary btn-danger mr-2">Select table</a>
+        											 
+        												<input type="hidden" class="form-control" id="table_id" name="table_id" value="0" required> 
+        												         								</div>
+        							</div>-->
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6" style="display:none;">
+                                        <div class="form-group">
+                                            <label for="branch_id">Select branch</label>
+                                            <select type="text" class="form-control" name="branch_id" id="branch_id"
+                                                required="">
+                                                <option value="535">Kozm the unisex salon</option>
+
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <div class="card card-pricing2 shadow">
+                            <span
+                                class="h6 w-60 mx-auto px-4 py-1 rounded-bottom bg-info text-white text-center ">Client
+                                Detailed Info</span>
+                            <div class="p-2">
+                                <div class="row">
+                                    <div class="col-lg-12 col-md-12 col-sm-12">
+                                        <div id="client_detailed_info"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12 col-md-12 col-sm-12 border " style="min-height: 350px;">
+                        <div class="card card-pricing2 shadow">
+                            <span
+                                class="h6 w-60 mx-auto px-4 py-1 rounded-bottom bg-info text-white text-center ">Services
+                                Details</span>
+                            <div class="p-2">
+
+
+
+                                <div class="app_service_row" id="app_service_row_1">
+
+
+
+                                    <hr>
+
+                                    <div class="row lbl">
+                                        <div class="col-lg-3 col-md-3 col-sm-12">
+                                            <label class="form-label service_name_lable">Service</label>
+                                        </div>
+                                        <div class="col-lg-2 col-md-2 col-sm-12">
+                                            <label class="form-label service_lable">Staff</label>
+                                        </div>
+                                        <div class="col-lg-2 col-md-2 col-sm-12">
+                                            <label class="form-label service_lable">Quantity</label>
+                                        </div>
+                                        <div class="col-lg-2 col-md-2 col-sm-12">
+                                            <label class="form-label service_lable">Price</label>
+                                        </div>
+                                        <div class="col-lg-2 col-md-2 col-sm-12">
+                                            <label class="form-label service_lable">Start time</label>
+                                        </div>
+                                        <!--     <div class="col-lg-4 col-md-4 col-sm-4">-->
+                                        <!--          <label class="form-label service_lable">End time -->
+                                        <!--          </label>-->
+                                        <!--</div>	 -->
+                                    </div>
+                                    <div class="first mt-1 first_app">
+                                        <div class="row app_content">
+
+                                            <div class="col-lg-3 col-md-3 col-sm-12">
+                                                <select
+                                                    class="form-control select2-show-search app_add_pck_ser select2-hidden-accessible"
+                                                    data-placeholder="Select Service" name="app_serv[]"
+                                                    data-select2-id="6810" tabindex="-1" aria-hidden="true">
+
+
+                                                    <optgroup label="">
+
+                                                        <option value="1" serprice="300.00" serduration="30"
+                                                            data-select2-id="6812">Haircut</option>
+
+                                                        <option value="2" serprice="300.00" serduration="0">Hairwash
+                                                        </option>
+
+                                                        <option value="258" serprice="150.00" serduration="30">BABY BOY
+                                                            HAIR CUT</option>
+
+                                                        <option value="259" serprice="6000.00" serduration="180">GLOBAL
+                                                            HAIR COLOUR AMMONIA</option>
+
+                                                        <option value="260" serprice="2000.00" serduration="75">MILK
+                                                            SHAKE HAIR SPA</option>
+
+                                                        <option value="263" serprice="200.00" serduration="20">FLIX HAIR
+                                                            CUT FEMALE</option>
+
+                                                        <option value="264" serprice="4000.00" serduration="150">
+                                                            PLASTICA HAIR TREATMENT LUXURY</option>
+
+                                                        <option value="265" serprice="700.00" serduration="30">DE TAN
+                                                            O3+ FACE &amp; NECK</option>
+
+                                                        <option value="266" serprice="500.00" serduration="30">Full Arms
+                                                            Scrub</option>
+
+                                                        <option value="267" serprice="800.00" serduration="45">Proads
+                                                            Hair Spa MALE</option>
+
+                                                        <option value="268" serprice="300.00" serduration="30">Hair
+                                                            Scalp Scrub MALE</option>
+
+                                                        <option value="269" serprice="100.00" serduration="15">NAIL ART
+                                                            PER NAIL</option>
+
+                                                        <option value="270" serprice="1300.00" serduration="45">PROADS
+                                                            HAIR SPA FEMALE</option>
+
+                                                        <option value="271" serprice="500.00" serduration="45">HAIR ROOT
+                                                            COLOR APPLICATION AND WASH ONLY FEMALE</option>
+
+                                                        <option value="272" serprice="800.00" serduration="45">HALF ROOT
+                                                            TOUCH UP(AMMONIA)-FEMALE</option>
+
+                                                        <option value="273" serprice="800.00" serduration="30">Hair
+                                                            Scalp Scrub FEMALE</option>
+
+                                                        <option value="274" serprice="350.00" serduration="45">Baby Girl
+                                                            Hair CUt</option>
+
+                                                        <option value="275" serprice="200.00" serduration="15">Neck Pack
+                                                        </option>
+
+                                                        <option value="276" serprice="500.00" serduration="20">Face
+                                                            Massage</option>
+
+                                                        <option value="277" serprice="1000.00" serduration="30">FULL LEG
+                                                            OIL MASSAGE</option>
+
+                                                        <option value="278" serprice="500.00" serduration="30">HAIR
+                                                            COLOUR APPLICATION ONLY MALE</option>
+
+                                                        <option value="279" serprice="7000.00" serduration="0">
+                                                            NANOPLASTIA HAIR TREATMENT LUXURY</option>
+
+                                                        <option value="280" serprice="200.00" serduration="10">HAIR
+                                                            TRIMMING FEMALE</option>
+
+                                                        <option value="281" serprice="1200.00" serduration="30">BIKINI
+                                                            WAX</option>
+
+                                                        <option value="282" serprice="300.00" serduration="15">BIKINI
+                                                            MASK</option>
+
+                                                        <option value="283" serprice="2000.00" serduration="60">
+                                                            SCHWARZKOPF HAIR SPA FEMALE</option>
+
+                                                        <option value="284" serprice="1500.00" serduration="45">
+                                                            SCHWARZKOPF HAIR SPA MALE</option>
+
+                                                        <option value="285" serprice="400.00" serduration="15">SCRUB
+                                                            HALF BACK</option>
+
+                                                        <option value="286" serprice="400.00" serduration="15">SCRUB
+                                                            HALF FRONT</option>
+
+                                                        <option value="287" serprice="3000.00" serduration="60">FULL
+                                                            BODY MASSAGE WITH OIL &amp; STEAM</option>
+
+                                                        <option value="288" serprice="3000.00" serduration="60">O3+
+                                                            FACIAL REGULAR</option>
+
+                                                        <option value="289" serprice="4000.00" serduration="70">O3+
+                                                            FACIAL LUXURY</option>
+
+                                                        <option value="290" serprice="2000.00" serduration="60">MILK
+                                                            SHAKE HAIR SPA LUXURY</option>
+
+                                                        <option value="291" serprice="100.00" serduration="10">HAIR SET
+                                                            MALE</option>
+
+                                                        <option value="292" serprice="2500.00" serduration="60">
+                                                            SCHWARZKOPF HAIR SPA LUXURY TREATMENT</option>
+
+                                                        <option value="293" serprice="1200.00" serduration="60">GLOBAL
+                                                            HAIR COLOR MALE SCHWARZKOPF PROFESSIONAL</option>
+
+                                                        <option value="294" serprice="200.00" serduration="20">THREADING
+                                                            FACE FEMALE</option>
+
+                                                        <option value="295" serprice="1400.00" serduration="45">LOREAL
+                                                            HAIR SPA FEMALE</option>
+
+                                                        <option value="296" serprice="1800.00" serduration="60">BIOTOP
+                                                            HAIR SPA LUXURY FEMALE</option>
+
+                                                        <option value="298" serprice="4000.00" serduration="180">HAIR
+                                                            PLEX TREATMENT</option>
+
+                                                        <option value="299" serprice="1000.00" serduration="30">HAIR
+                                                            STYLE CURL (F)</option>
+
+                                                        <option value="300" serprice="500.00" serduration="20">SAREE
+                                                            DRAPING</option>
+
+                                                        <option value="301" serprice="300.00" serduration="20">HAIR SET
+                                                            FEMALE</option>
+
+                                                        <option value="302" serprice="10000.00" serduration="360">GLOBAL
+                                                            HAIR COLOR WITH HIGHLIGHTS</option>
+
+                                                        <option value="303" serprice="500.00" serduration="20">HAIR
+                                                            SCALP SCRUB (F)</option>
+
+                                                        <option value="304" serprice="700.00" serduration="40">HAIR
+                                                            SCALP SCRUB WITH WASH BLAST DRY (F)</option>
+
+                                                        <option value="305" serprice="800.00" serduration="50">HAIR
+                                                            SCALP SCRUB WITH WASH &amp; BLOW DRY (F)</option>
+
+                                                        <option value="306" serprice="2000.00" serduration="45">
+                                                            SCHWARZKOPF HAIR SPA WITH BOOSTER (F)</option>
+
+                                                        <option value="307" serprice="1400.00" serduration="45">ROOT
+                                                            TOUCH UP (SCHWARZKOPF)</option>
+
+                                                        <option value="308" serprice="600.00" serduration="20">FACE
+                                                            MASSAGE O3+</option>
+
+                                                        <option value="309" serprice="2500.00" serduration="30">GROOM
+                                                            MAKEUP IN SALON</option>
+
+                                                        <option value="310" serprice="100.00" serduration="0">CHIN WAX
+                                                        </option>
+
+                                                        <option value="311" serprice="1000.00" serduration="0">HALF ROOT
+                                                            TOUCH UP (AMMONIA FREE)-FEMALE</option>
+
+                                                        <option value="312" serprice="300.00" serduration="20">
+                                                            WAXING-FACE-BRAZILIAN</option>
+
+                                                        <option value="313" serprice="500.00" serduration="20">NAIL ART
+                                                            GLITTER</option>
+
+                                                        <option value="314" serprice="4500.00" serduration="0">KERATIN
+                                                            TREATMENT</option>
+
+                                                        <option value="315" serprice="500.00" serduration="0">NATURICA
+                                                            HAIR SCRUB</option>
+
+                                                        <option value="316" serprice="8000.00" serduration="120">
+                                                            BOTOLISS HAIR TREATMENT LUXURY</option>
+
+                                                        <option value="317" serprice="500.00" serduration="20">FEET
+                                                            MASSAGE</option>
+
+                                                        <option value="318" serprice="100.00" serduration="10">FACE WASH
+                                                        </option>
+
+                                                        <option value="319" serprice="200.00" serduration="20">UNDERARMS
+                                                            DE TAN</option>
+
+                                                        <option value="320" serprice="800.00" serduration="45">HAIR SPA
+                                                            MALE</option>
+
+                                                        <option value="321" serprice="500.00" serduration="15">HAIR
+                                                            STEAM</option>
+
+                                                        <option value="322" serprice="500.00" serduration="30">DEEP
+                                                            CONDITIONING</option>
+
+                                                        <option value="323" serprice="6000.00" serduration="180">NEOPLEX
+                                                            HAIR TREATMENT</option>
+
+                                                        <option value="324" serprice="2000.00" serduration="45">HYDRA
+                                                            CLEANUP 03+ LUXURY</option>
+
+                                                        <option value="325" serprice="500.00" serduration="30">DE TAN
+                                                            O3+ FACE</option>
+
+                                                        <option value="326" serprice="300.00" serduration="20">NAIL
+                                                            SHAPING</option>
+
+                                                        <option value="327" serprice="4000.00" serduration="90">O3+
+                                                            HYDRA FACIAL LUXURY</option>
+
+                                                        <option value="328" serprice="500.00" serduration="25">HAIRSTYLE
+                                                            SIMPLE BUN FEMALE</option>
+
+                                                        <option value="329" serprice="800.00" serduration="45">HAIR SPA
+                                                            FEMALE</option>
+
+                                                        <option value="330" serprice="600.00" serduration="45">HAIR CUT
+                                                            FEMALE LONG LENGTH</option>
+
+                                                        <option value="331" serprice="18000.00" serduration="0">BRIDAL
+                                                            MAKEUP WITH TOUCH UP OUTDOOR</option>
+
+                                                        <option value="332" serprice="1400.00" serduration="60">
+                                                            SCHWARZKOPF HAIR COLOUR ZERO AMMONIA MALE</option>
+
+                                                        <option value="333" serprice="250.00" serduration="20">NAIL GEL
+                                                            EXTENSION PER NAIL</option>
+
+                                                        <option value="334" serprice="3500.00" serduration="60">O3+
+                                                            HYDRA FACIAL ROYAL</option>
+
+                                                        <option value="335" serprice="300.00" serduration="20">NORMAL
+                                                            NAIL PAINT APPLICATION</option>
+
+                                                        <option value="336" serprice="300.00" serduration="15">FACIAL
+                                                            HAIR REMOVAL</option>
+
+                                                        <option value="337" serprice="200.00" serduration="15">FACE
+                                                            SCRUB</option>
+
+                                                        <option value="338" serprice="3000.00" serduration="60">ANTI TAN
+                                                            FACIAL TREATMENT</option>
+
+                                                        <option value="339" serprice="1000.00" serduration="45">CLEAN UP
+                                                            OILY SKIN LUXURY</option>
+
+                                                        <option value="340" serprice="3000.00" serduration="45">FULL
+                                                            BODY DE TAN O3+</option>
+
+                                                        <option value="341" serprice="700.00" serduration="0">BACK HAIR
+                                                            REMOVAL WITH RAZORS</option>
+
+                                                        <option value="342" serprice="100.00" serduration="15">Flicks
+                                                            Hair Cut Without Wash</option>
+
+                                                        <option value="343" serprice="2000.00" serduration="45">NAIL GEL
+                                                            POLISH WITH NAIL ART</option>
+
+                                                        <option value="344" serprice="700.00" serduration="15">NECK
+                                                            SCRUB</option>
+
+                                                        <option value="345" serprice="500.00" serduration="25">NAIL ART
+                                                            CHROME</option>
+
+                                                        <option value="346" serprice="200.00" serduration="10">FACE
+                                                            CLEANUP (M)</option>
+
+                                                        <option value="347" serprice="6000.00" serduration="180">GLOBAL
+                                                            HAIR COLOUR SCHWARZKOPF FEMALE</option>
+
+                                                        <option value="348" serprice="500.00" serduration="45">HAIR
+                                                            COLOR APPLICATION WITH WASH</option>
+
+                                                        <option value="349" serprice="500.00" serduration="20">BACK
+                                                            MASSAGE-FEMALE</option>
+
+                                                        <option value="350" serprice="1000.00" serduration="30">HAIR
+                                                            STYLE FEMALE</option>
+
+                                                        <option value="351" serprice="200.00" serduration="10">NOSE
+                                                            SCRUB</option>
+
+                                                        <option value="352" serprice="200.00" serduration="10">NOSE WAX
+                                                            BRAZILIAN</option>
+
+                                                        <option value="353" serprice="7000.00" serduration="180">
+                                                            Botoliss treatment</option>
+
+                                                        <option value="354" serprice="500.00" serduration="20">BACK
+                                                            CLEAN UP</option>
+
+                                                        <option value="355" serprice="2000.00" serduration="25">KOREAN
+                                                            GLASS CLEAN UP ROYAL</option>
+
+                                                        <option value="356" serprice="300.00" serduration="20">Acrylic
+                                                            Extension Per Nail</option>
+
+                                                        <option value="357" serprice="3000.00" serduration="45">DE TAN
+                                                            FULL BODY WAX</option>
+
+                                                        <option value="358" serprice="500.00" serduration="20">EYE
+                                                            LASHES</option>
+
+                                                        <option value="359" serprice="300.00" serduration="20">FACE
+                                                            RAZER</option>
+
+                                                        <option value="360" serprice="6500.00" serduration="240">
+                                                            PURELUXE HAIR TREATMENT </option>
+
+                                                        <option value="361" serprice="6000.00" serduration="180">GLOBAL
+                                                            HAIR COLOUR (AMMONIA FREE) - FEMALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="HAIR SERVICES">
+
+                                                        <option value="3" serprice="500.00" serduration="0">WOMENS HAIR
+                                                            CUT - FEMALE</option>
+
+                                                        <option value="4" serprice="500.00" serduration="0">ADVANCE HAIR
+                                                            CUT - FEMALE</option>
+
+                                                        <option value="5" serprice="200.00" serduration="0">BLOW DRY
+                                                            ONLY - FEMALE</option>
+
+                                                        <option value="6" serprice="250.00" serduration="0">BLOW DRY
+                                                            ONLY OUT CURLS - FEMALE</option>
+
+                                                        <option value="7" serprice="200.00" serduration="0">SHAMPOO AND
+                                                            CONDITIONING WITH BLAST DRY - FEMALE</option>
+
+                                                        <option value="8" serprice="300.00" serduration="0">SHAMPOO AND
+                                                            CONDITIONING WITH NATURAL STYLING - FEMALE</option>
+
+                                                        <option value="9" serprice="400.00" serduration="40">SHAMPOO AND
+                                                            CONDITIONING WITH OUT CURLS - FEMALE</option>
+
+                                                        <option value="10" serprice="400.00" serduration="0">TREATMENT
+                                                            WASH - FEMALE</option>
+
+                                                        <option value="11" serprice="800.00" serduration="0">HEAD
+                                                            MASSAGE WITH WASH - FEMALE</option>
+
+                                                        <option value="12" serprice="250.00" serduration="0">MENS HAIR
+                                                            CUT - MALE</option>
+
+                                                        <option value="13" serprice="400.00" serduration="0">ADVANCE
+                                                            HAIR CUT - MALE</option>
+
+                                                        <option value="14" serprice="150.00" serduration="0">BEARD
+                                                            STYLING / SHAVING - MALE</option>
+
+                                                        <option value="15" serprice="150.00" serduration="0">SHAMPOO AND
+                                                            CONDITIONING WITH NATURAL STYLING - MALE</option>
+
+                                                        <option value="16" serprice="250.00" serduration="0">TREATMENT
+                                                            WASH - MALE</option>
+
+                                                        <option value="17" serprice="500.00" serduration="0">HEAD
+                                                            MASSAGE WITH WASH - MALE</option>
+
+                                                        <option value="18" serprice="300.00" serduration="0">BACK HAIR
+                                                            TRIMMING - MALE</option>
+
+                                                        <option value="19" serprice="300.00" serduration="0">FRONT HAIR
+                                                            TRIMMING - MALE</option>
+
+                                                        <option value="20" serprice="250.00" serduration="0">HEAD SHAVE
+                                                            - MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="IRONING /TONING / IRON CURLS">
+
+                                                        <option value="21" serprice="650.00" serduration="0">IRONING
+                                                            /TONING / IRON CURLS - UPTO SHOULDER</option>
+
+                                                        <option value="22" serprice="800.00" serduration="0">IRONING
+                                                            /TONING / IRON CURLS - BELOW SHOULDER</option>
+
+                                                        <option value="23" serprice="900.00" serduration="0">IRONING
+                                                            /TONING / IRON CURLS - UPTO WAIST</option>
+
+                                                        <option value="24" serprice="1100.00" serduration="0">IRONING
+                                                            /TONING / IRON CURLS - BELOW WAIST</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="TEXTURE SERVICES">
+
+                                                        <option value="25" serprice="4000.00" serduration="0">SMOOTHNING
+                                                        </option>
+
+                                                        <option value="26" serprice="4000.00" serduration="0">
+                                                            STRAIGHTNING</option>
+
+                                                        <option value="27" serprice="5000.00" serduration="0">REBONDING
+                                                        </option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="KERATINE TREATMENT">
+
+                                                        <option value="28" serprice="4500.00" serduration="0">BRASIL
+                                                            CACAU - FEMALE</option>
+
+                                                        <option value="29" serprice="5500.00" serduration="0">HAIR BOTOX
+                                                            TREATMENT - FEMALE</option>
+
+                                                        <option value="30" serprice="3000.00" serduration="0">HAIR BOTOX
+                                                            - MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="HAIR TREATMENTS">
+
+                                                        <option value="31" serprice="2000.00" serduration="0">METAL DX -
+                                                            FEMALE</option>
+
+                                                        <option value="32" serprice="1200.00" serduration="0">CLEAR ANTI
+                                                            DANDRUFF - FEMALE</option>
+
+                                                        <option value="33" serprice="1200.00" serduration="0">
+                                                            ANTI-HAIRFALL - FEMALE</option>
+
+                                                        <option value="34" serprice="800.00" serduration="0">INNER SPA -
+                                                            FEMALE</option>
+
+                                                        <option value="35" serprice="1500.00" serduration="0">METAL DX -
+                                                            MALE</option>
+
+                                                        <option value="36" serprice="1000.00" serduration="0">CLEAR ANTI
+                                                            DANDRUFF - MALE</option>
+
+                                                        <option value="37" serprice="1200.00" serduration="0">
+                                                            ANTI-HAIRFALL - MALE</option>
+
+                                                        <option value="38" serprice="700.00" serduration="0">INNER SPA -
+                                                            MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="HAIR COLOURING">
+
+                                                        <option value="39" serprice="1200.00" serduration="0">ROOT TOUCH
+                                                            UP(AMMONIA) - FEMALE</option>
+
+                                                        <option value="40" serprice="1400.00" serduration="0">ROOT TOUCH
+                                                            UP (AMMONIA FREE) - FEMALE</option>
+
+                                                        <option value="41" serprice="800.00" serduration="0">ROOT TOUCH
+                                                            UP(AMMONIA) - MALE</option>
+
+                                                        <option value="42" serprice="1000.00" serduration="0">ROOT TOUCH
+                                                            UP (AMMONIA FREE) - MALE</option>
+
+                                                        <option value="43" serprice="500.00" serduration="0">COLOURING
+                                                            BEARD (AMMONIA) - MALE</option>
+
+                                                        <option value="44" serprice="700.00" serduration="0">COLOURING
+                                                            BEARD (AMMONIA FREE) - MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="GLOBAL COLOURING">
+
+                                                        <option value="45" serprice="6000.00" serduration="180">GLOBAL
+                                                            HAIR COLOR (AMMONIA) - FEMALE</option>
+
+                                                        <option value="46" serprice="3000.00" serduration="0">AMONIA
+                                                            FREE - FEMALE</option>
+
+                                                        <option value="47" serprice="1000.00" serduration="0">GLOBAL
+                                                            HAIR COLOUR (AMMONIA) - MALE</option>
+
+                                                        <option value="48" serprice="1200.00" serduration="0">GLOBAL
+                                                            HAIR COLOUR (AMMONIA FREE) - MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="HAIR HIGHLIGHTS">
+
+                                                        <option value="49" serprice="500.00" serduration="0">HAIR
+                                                            HIGHLIGHTS PER STROKE - FEMALE</option>
+
+                                                        <option value="50" serprice="4500.00" serduration="0">HAIR
+                                                            HIGHLIGHTS FULL HAIR STROKE - FEMALE</option>
+
+                                                        <option value="51" serprice="6000.00" serduration="0">BALYAGE -
+                                                            FEMALE</option>
+
+                                                        <option value="52" serprice="6000.00" serduration="0">OMBRE -
+                                                            FEMALE</option>
+
+                                                        <option value="53" serprice="350.00" serduration="0">HAIR
+                                                            HIGHLIGHTS PER STROKE - MALE</option>
+
+                                                        <option value="54" serprice="3000.00" serduration="0">HAIR
+                                                            HIGHLIGHTS FULL HAIR STROKE - MALE</option>
+
+                                                        <option value="55" serprice="3000.00" serduration="0">BALYAGE -
+                                                            MALE</option>
+
+                                                        <option value="56" serprice="3000.00" serduration="0">OMBRE -
+                                                            MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="HAIR SPA TREATMENT">
+
+                                                        <option value="57" serprice="800.00" serduration="0">LOREAL -
+                                                            FEMALE</option>
+
+                                                        <option value="58" serprice="1200.00" serduration="0">
+                                                            SCHWARZKOPF - FEMALE</option>
+
+                                                        <option value="59" serprice="1200.00" serduration="0">NATURICA -
+                                                            FEMALE</option>
+
+                                                        <option value="60" serprice="1200.00" serduration="0">KERATIN
+                                                            SPA - FEMALE</option>
+
+                                                        <option value="61" serprice="600.00" serduration="0">LOREAL -
+                                                            MALE</option>
+
+                                                        <option value="62" serprice="700.00" serduration="0">SCHWARZKOPF
+                                                            - MALE</option>
+
+                                                        <option value="63" serprice="1000.00" serduration="0">NATURICA -
+                                                            MALE</option>
+
+                                                        <option value="64" serprice="1000.00" serduration="0">KERATIN
+                                                            SPA - MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="LUXURY TREATMENT">
+
+                                                        <option value="65" serprice="1500.00" serduration="0">LUXURY
+                                                            SHINE - FEMALE</option>
+
+                                                        <option value="66" serprice="1100.00" serduration="0">LOREAL -
+                                                            FEMALE</option>
+
+                                                        <option value="67" serprice="1300.00" serduration="0">
+                                                            SCHWARZKOPF - FEMALE</option>
+
+                                                        <option value="68" serprice="1500.00" serduration="0">NATURICA -
+                                                            FEMALE</option>
+
+                                                        <option value="69" serprice="1000.00" serduration="0">LUXURY
+                                                            SHINE - MALE</option>
+
+                                                        <option value="70" serprice="800.00" serduration="0">LOREAL -
+                                                            MALE</option>
+
+                                                        <option value="71" serprice="850.00" serduration="0">SCHWARZKOPF
+                                                            - MALE</option>
+
+                                                        <option value="72" serprice="1000.00" serduration="0">NATURICA -
+                                                            MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="BEAUTY SERVICES">
+
+                                                        <option value="73" serprice="50.00" serduration="15">EYEBROWS -
+                                                            FEMALE</option>
+
+                                                        <option value="74" serprice="40.00" serduration="0">JAWLINE -
+                                                            FEMALE</option>
+
+                                                        <option value="75" serprice="250.00" serduration="0">FACE -
+                                                            FEMALE</option>
+
+                                                        <option value="76" serprice="30.00" serduration="0">CHIN /
+                                                            FOREHEAD / LOWERLIPS /UPPERLIPS - FEMALE</option>
+
+                                                        <option value="78" serprice="50.00" serduration="0">EYEBROWS -
+                                                            MALE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="WAXING">
+
+                                                        <option value="79" serprice="300.00" serduration="0">WAXING -
+                                                            FACE &amp; NECK - REGULAR</option>
+
+                                                        <option value="80" serprice="350.00" serduration="0">WAXING -
+                                                            FULL ARMS - REGULAR</option>
+
+                                                        <option value="81" serprice="250.00" serduration="0">WAXING -
+                                                            HALF ARMS - REGULAR</option>
+
+                                                        <option value="82" serprice="700.00" serduration="0">WAXING -
+                                                            FULL LEGS - REGULAR</option>
+
+                                                        <option value="83" serprice="400.00" serduration="0">WAXING -
+                                                            HALF LEGS - REGULAR</option>
+
+                                                        <option value="84" serprice="200.00" serduration="0">WAXING -
+                                                            STOMACH - REGULAR</option>
+
+                                                        <option value="85" serprice="500.00" serduration="0">WAXING -
+                                                            FULL FRONT - REGULAR</option>
+
+                                                        <option value="86" serprice="100.00" serduration="0">WAXING -
+                                                            FEET / PALM - REGULAR</option>
+
+                                                        <option value="87" serprice="500.00" serduration="0">WAXING -
+                                                            FULL BACK - REGULAR</option>
+
+                                                        <option value="88" serprice="2000.00" serduration="0">WAXING -
+                                                            FULL BODY - REGULAR</option>
+
+                                                        <option value="89" serprice="1000.00" serduration="0">WAXING -
+                                                            FULL BIKINI - REGULAR</option>
+
+                                                        <option value="90" serprice="400.00" serduration="0">WAXING -
+                                                            BUTTS - REGULAR</option>
+
+                                                        <option value="91" serprice="100.00" serduration="0">WAXING -
+                                                            UNDER ARMS - REGULAR</option>
+
+                                                        <option value="92" serprice="100.00" serduration="0">WAXING -
+                                                            EYEBROWS - REGULAR</option>
+
+                                                        <option value="93" serprice="50.00" serduration="0">WAXING -
+                                                            UPPERLIPS - REGULAR</option>
+
+                                                        <option value="94" serprice="100.00" serduration="0">WAXING -
+                                                            JAWLINE - REGULAR</option>
+
+                                                        <option value="95" serprice="500.00" serduration="0">WAXING -
+                                                            FACE &amp; NECK - LIPOSOLUBLE</option>
+
+                                                        <option value="96" serprice="500.00" serduration="0">WAXING -
+                                                            FULL ARMS - LIPOSOLUBLE</option>
+
+                                                        <option value="97" serprice="350.00" serduration="0">WAXING -
+                                                            HALF ARMS - LIPOSOLUBLE</option>
+
+                                                        <option value="98" serprice="900.00" serduration="0">WAXING -
+                                                            FULL LEGS - LIPOSOLUBLE</option>
+
+                                                        <option value="99" serprice="500.00" serduration="0">WAXING -
+                                                            HALF LEGS - LIPOSOLUBLE</option>
+
+                                                        <option value="100" serprice="400.00" serduration="0">WAXING -
+                                                            STOMACH - LIPOSOLUBLE</option>
+
+                                                        <option value="101" serprice="700.00" serduration="0">WAXING -
+                                                            FULL FRONT - LIPOSOLUBLE</option>
+
+                                                        <option value="102" serprice="200.00" serduration="0">WAXING -
+                                                            FEET / PALM - LIPOSOLUBLE</option>
+
+                                                        <option value="103" serprice="700.00" serduration="0">WAXING -
+                                                            FULL BACK - LIPOSOLUBLE</option>
+
+                                                        <option value="104" serprice="2500.00" serduration="0">WAXING -
+                                                            FULL BODY - LIPOSOLUBLE</option>
+
+                                                        <option value="105" serprice="1200.00" serduration="0">WAXING -
+                                                            FULL BIKINI - LIPOSOLUBLE</option>
+
+                                                        <option value="106" serprice="600.00" serduration="0">WAXING -
+                                                            BUTTS - LIPOSOLUBLE</option>
+
+                                                        <option value="107" serprice="200.00" serduration="0">WAXING -
+                                                            UNDER ARMS - LIPOSOLUBLE</option>
+
+                                                        <option value="108" serprice="150.00" serduration="0">WAXING -
+                                                            EYEBROWS - LIPOSOLUBLE</option>
+
+                                                        <option value="109" serprice="100.00" serduration="0">WAXING -
+                                                            UPPERLIPS - LIPOSOLUBLE</option>
+
+                                                        <option value="110" serprice="200.00" serduration="0">WAXING -
+                                                            JAWLINE - LIPOSOLUBLE</option>
+
+                                                        <option value="111" serprice="700.00" serduration="0">WAXING -
+                                                            FACE &amp; NECK - BRAZILIAN</option>
+
+                                                        <option value="112" serprice="800.00" serduration="0">WAXING -
+                                                            FULL ARMS - BRAZILIAN</option>
+
+                                                        <option value="113" serprice="600.00" serduration="0">WAXING -
+                                                            HALF ARMS - BRAZILIAN</option>
+
+                                                        <option value="114" serprice="1100.00" serduration="0">WAXING -
+                                                            FULL LEGS - BRAZILIAN</option>
+
+                                                        <option value="115" serprice="800.00" serduration="0">WAXING -
+                                                            HALF LEGS - BRAZILIAN</option>
+
+                                                        <option value="116" serprice="600.00" serduration="0">WAXING -
+                                                            STOMACH - BRAZILIAN</option>
+
+                                                        <option value="117" serprice="1000.00" serduration="0">WAXING -
+                                                            FULL FRONT - BRAZILIAN</option>
+
+                                                        <option value="118" serprice="400.00" serduration="0">WAXING -
+                                                            FEET / PALM - BRAZILIAN</option>
+
+                                                        <option value="119" serprice="1000.00" serduration="0">WAXING -
+                                                            FULL BACK - BRAZILIAN</option>
+
+                                                        <option value="120" serprice="3500.00" serduration="0">WAXING -
+                                                            FULL BODY - BRAZILIAN</option>
+
+                                                        <option value="121" serprice="1500.00" serduration="0">WAXING -
+                                                            FULL BIKINI - BRAZILIAN</option>
+
+                                                        <option value="122" serprice="800.00" serduration="0">WAXING -
+                                                            BUTTS - BRAZILIAN</option>
+
+                                                        <option value="123" serprice="300.00" serduration="0">WAXING -
+                                                            UNDERARMS - BRAZILIAN</option>
+
+                                                        <option value="124" serprice="200.00" serduration="0">WAXING -
+                                                            EYEBROWS - BRAZILIAN</option>
+
+                                                        <option value="125" serprice="200.00" serduration="0">WAXING -
+                                                            UPPERLIPS - BRAZILIAN</option>
+
+                                                        <option value="126" serprice="300.00" serduration="0">WAXING -
+                                                            JAWLINE - BRAZILIAN</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="SKIN POLISH">
+
+                                                        <option value="127" serprice="3000.00" serduration="0">SKIN
+                                                            POLISH - FULL BODY - ROYAL</option>
+
+                                                        <option value="128" serprice="1700.00" serduration="0">SKIN
+                                                            POLISH - FULL BACK - ROYAL</option>
+
+                                                        <option value="129" serprice="1700.00" serduration="0">SKIN
+                                                            POLISH - FULL FRONT - ROYAL</option>
+
+                                                        <option value="130" serprice="1000.00" serduration="0">SKIN
+                                                            POLISH - FULL ARMS - ROYAL</option>
+
+                                                        <option value="131" serprice="700.00" serduration="0">SKIN
+                                                            POLISH - HALF ARMS - ROYAL</option>
+
+                                                        <option value="132" serprice="1500.00" serduration="0">SKIN
+                                                            POLISH - FULL LEGS - ROYAL</option>
+
+                                                        <option value="133" serprice="700.00" serduration="0">SKIN
+                                                            POLISH - HALF LEGS - ROYAL</option>
+
+                                                        <option value="134" serprice="6000.00" serduration="0">SKIN
+                                                            POLISH - FULL BODY - LUXURY</option>
+
+                                                        <option value="135" serprice="3000.00" serduration="0">SKIN
+                                                            POLISH - FULL BACK - LUXURY</option>
+
+                                                        <option value="136" serprice="3000.00" serduration="0">SKIN
+                                                            POLISH - FULL FRONT - LUXURY</option>
+
+                                                        <option value="137" serprice="1500.00" serduration="0">SKIN
+                                                            POLISH - FULL ARMS - LUXURY</option>
+
+                                                        <option value="138" serprice="1300.00" serduration="0">SKIN
+                                                            POLISH - HALF ARMS - LUXURY</option>
+
+                                                        <option value="139" serprice="3000.00" serduration="0">SKIN
+                                                            POLISH - FULL LEGS - LUXURY</option>
+
+                                                        <option value="140" serprice="1500.00" serduration="0">SKIN
+                                                            POLISH - HALF LEGS - LUXURY</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="SKIN SERVICES">
+
+                                                        <option value="141" serprice="600.00" serduration="0">CLEANUP
+                                                            ALL SKIN TYPES ROYAL</option>
+
+                                                        <option value="142" serprice="800.00" serduration="0">CLEANUP
+                                                            ACNE PRON SKIN ROYAL</option>
+
+                                                        <option value="143" serprice="600.00" serduration="0">CLEANUP
+                                                            SENSITIVE SKIN ROYAL</option>
+
+                                                        <option value="144" serprice="800.00" serduration="0">CLEANUP
+                                                            INSTANT GLOW ROYAL</option>
+
+                                                        <option value="145" serprice="1000.00" serduration="0">CLEANUP
+                                                            O3+ WHITENING ROYAL</option>
+
+                                                        <option value="146" serprice="1500.00" serduration="0">HYDRA
+                                                            CLEANUP ROYAL</option>
+
+                                                        <option value="147" serprice="800.00" serduration="0">CLEANUP
+                                                            ALL SKIN TYPES LUXURY</option>
+
+                                                        <option value="148" serprice="1000.00" serduration="0">CLEANUP
+                                                            ACNE PRONE SKIN LUXURY</option>
+
+                                                        <option value="149" serprice="800.00" serduration="0">CLEANUP
+                                                            SENSITIVE SKIN LUXURY</option>
+
+                                                        <option value="150" serprice="1000.00" serduration="0">CLEANUP
+                                                            INSTANT GLOW LUXURY</option>
+
+                                                        <option value="151" serprice="1200.00" serduration="0">CLEANUP
+                                                            O3+ WHITENING LUXURY</option>
+
+                                                        <option value="152" serprice="1800.00" serduration="0">HYDRA
+                                                            CLEAN UP LUXURY</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="BLEACH AND DE TAN">
+
+                                                        <option value="153" serprice="350.00" serduration="0">FACE &amp;
+                                                            NECK - BLEACH</option>
+
+                                                        <option value="154" serprice="500.00" serduration="0">FACE /
+                                                            NECK / SHOULDER - BLEACH</option>
+
+                                                        <option value="155" serprice="200.00" serduration="0">FACE -
+                                                            BLEACH</option>
+
+                                                        <option value="156" serprice="200.00" serduration="0">NECK -
+                                                            BLEACH</option>
+
+                                                        <option value="157" serprice="200.00" serduration="0">SHOULDER -
+                                                            BLEACH</option>
+
+                                                        <option value="158" serprice="500.00" serduration="0">FULL ARMS
+                                                            - BLEACH</option>
+
+                                                        <option value="159" serprice="300.00" serduration="0">HALF ARMS
+                                                            - BLEACH</option>
+
+                                                        <option value="160" serprice="500.00" serduration="0">FULL LEGS
+                                                            - BLEACH</option>
+
+                                                        <option value="161" serprice="400.00" serduration="0">HAFL LEGS
+                                                            - BLEACH</option>
+
+                                                        <option value="162" serprice="300.00" serduration="0">STOMACH -
+                                                            BLEACH</option>
+
+                                                        <option value="163" serprice="500.00" serduration="0">FULL FRONT
+                                                            - BLEACH</option>
+
+                                                        <option value="164" serprice="500.00" serduration="0">FULL BACK
+                                                            - BLEACH</option>
+
+                                                        <option value="165" serprice="200.00" serduration="0">FEET /
+                                                            PALM - BLEACH</option>
+
+                                                        <option value="166" serprice="1700.00" serduration="0">FULL BODY
+                                                            - BLEACH</option>
+
+                                                        <option value="167" serprice="1000.00" serduration="0">FULL
+                                                            BIKINI - BLEACH</option>
+
+                                                        <option value="168" serprice="400.00" serduration="0">BUTTS -
+                                                            BLEACH</option>
+
+                                                        <option value="169" serprice="500.00" serduration="0">DE TAN
+                                                            FACE &amp; NECK</option>
+
+                                                        <option value="170" serprice="700.00" serduration="0">FACE /
+                                                            NECK / SHOULDER - DE-TAN</option>
+
+                                                        <option value="171" serprice="300.00" serduration="0">DE TAN
+                                                            FACE</option>
+
+                                                        <option value="172" serprice="300.00" serduration="0">NECK -
+                                                            DE-TAN</option>
+
+                                                        <option value="173" serprice="300.00" serduration="0">SHOULDER -
+                                                            DE-TAN</option>
+
+                                                        <option value="174" serprice="650.00" serduration="0">FULL ARMS
+                                                            - DE-TAN</option>
+
+                                                        <option value="175" serprice="350.00" serduration="0">HALF ARMS
+                                                            - DE-TAN</option>
+
+                                                        <option value="176" serprice="800.00" serduration="0">FULL LEGS
+                                                            - DE-TAN</option>
+
+                                                        <option value="177" serprice="600.00" serduration="0">HAFL LEGS
+                                                            - DE-TAN</option>
+
+                                                        <option value="178" serprice="500.00" serduration="0">STOMACH -
+                                                            DE-TAN</option>
+
+                                                        <option value="179" serprice="800.00" serduration="0">FULL FRONT
+                                                            - DE-TAN</option>
+
+                                                        <option value="180" serprice="800.00" serduration="0">FULL BACK
+                                                            - DE-TAN</option>
+
+                                                        <option value="181" serprice="250.00" serduration="0">FEET /
+                                                            PALM - DE-TAN</option>
+
+                                                        <option value="182" serprice="2200.00" serduration="0">FULL BODY
+                                                            - DE TAN</option>
+
+                                                        <option value="183" serprice="1300.00" serduration="0">FULL
+                                                            BIKINI - DE-TAN</option>
+
+                                                        <option value="184" serprice="800.00" serduration="0">BUTTS - DE
+                                                            TAN</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="FACIAL">
+
+                                                        <option value="185" serprice="1000.00" serduration="0">FRUIT
+                                                            FACIAL (ALL SKIN TYPES) - REGULAR</option>
+
+                                                        <option value="186" serprice="1500.00" serduration="0">FACIAL
+                                                            SENSITIVE SKIN - REGULAR</option>
+
+                                                        <option value="187" serprice="2000.00" serduration="0">FACIAL
+                                                            SKIN BRIGHTENING - REGULAR</option>
+
+                                                        <option value="188" serprice="1700.00" serduration="0">FACIAL
+                                                            SENSI ACNE PRONE - REGULAR</option>
+
+                                                        <option value="189" serprice="2000.00" serduration="0">FACIAL
+                                                            HYDRA BOOST (FOR DRY SKIN) - REGULAR</option>
+
+                                                        <option value="190" serprice="1500.00" serduration="0">FACIAL
+                                                            CLARIFYING (OILY SKIN) - REGULAR</option>
+
+                                                        <option value="191" serprice="2000.00" serduration="0">MINI LIFT
+                                                            (ANTI AGING) - REGULAR</option>
+
+                                                        <option value="192" serprice="2000.00" serduration="0">ANTI-TAN
+                                                            FACIAL TREATMENT - REGULAR</option>
+
+                                                        <option value="193" serprice="2500.00" serduration="0">FOREVER
+                                                            YOUNG - REGULAR</option>
+
+                                                        <option value="194" serprice="3000.00" serduration="0">O3+BRIDAL
+                                                            FACIAL - REGULAR</option>
+
+                                                        <option value="195" serprice="3000.00" serduration="0">HYDRA
+                                                            MACHINE TREATMENT - REGULAR</option>
+
+                                                        <option value="196" serprice="4000.00" serduration="0">KOREAN
+                                                            GLASS TREATMENT - REGULAR</option>
+
+                                                        <option value="197" serprice="1500.00" serduration="0">FRUIT
+                                                            FACIAL (ALL SKIN TYPES) - LUXURY</option>
+
+                                                        <option value="198" serprice="2000.00" serduration="0">FACIAL
+                                                            SENSITIVE SKIN - LUXURY</option>
+
+                                                        <option value="199" serprice="2500.00" serduration="0">FACIAL
+                                                            SKIN BRIGHTENING - LUXURY</option>
+
+                                                        <option value="200" serprice="2000.00" serduration="0">FACIAL
+                                                            SENSI ACNE PRONE - LUXURY</option>
+
+                                                        <option value="201" serprice="3000.00" serduration="0">FACIAL
+                                                            HYDRA BOOST (FOR DRY SKIN) - LUXURY</option>
+
+                                                        <option value="202" serprice="2500.00" serduration="0">FACIAL
+                                                            CLARIFYING (OILY SKIN) - LUXURY</option>
+
+                                                        <option value="203" serprice="3000.00" serduration="0">MINI LIFT
+                                                            (ANTI AGING) - LUXURY</option>
+
+                                                        <option value="204" serprice="3000.00" serduration="0">ANTI-TAN
+                                                            FACIAL TREATMENT - LUXURY</option>
+
+                                                        <option value="205" serprice="3500.00" serduration="0">FOREVER
+                                                            YOUNG - LUXURY</option>
+
+                                                        <option value="206" serprice="4000.00" serduration="0">O3+BRIDAL
+                                                            FACIAL - LUXURY</option>
+
+                                                        <option value="207" serprice="4000.00" serduration="0">HYDRA
+                                                            MACHINE TREATMENT - LUXURY</option>
+
+                                                        <option value="208" serprice="6000.00" serduration="0">KOREAN
+                                                            GLASS TREATMENT - LUXURY</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="NAILS">
+
+                                                        <option value="209" serprice="200.00" serduration="0">SHAPING OF
+                                                            NAILS</option>
+
+                                                        <option value="210" serprice="150.00" serduration="0">NAIL
+                                                            POLISH APPLICATION</option>
+
+                                                        <option value="211" serprice="1000.00" serduration="0">DRY
+                                                            MANICURE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="GEL POLISH OR EXTENSION">
+
+                                                        <option value="212" serprice="1000.00" serduration="0">GEL
+                                                            POLISH APPLICATION</option>
+
+                                                        <option value="213" serprice="100.00" serduration="0">FRENCH ART
+                                                            (PER NAILS)</option>
+
+                                                        <option value="214" serprice="100.00" serduration="0">OMBRE ART
+                                                            (PER NAILS)</option>
+
+                                                        <option value="215" serprice="100.00" serduration="0">MARBLE ART
+                                                            (PER NAILS)</option>
+
+                                                        <option value="216" serprice="100.00" serduration="0">STONE /
+                                                            CAVIAR (PER NAILS)</option>
+
+                                                        <option value="217" serprice="50.00" serduration="0">STICKER /
+                                                            STRIP AND FREE HAND FLOWER (PER NAILS)</option>
+
+                                                        <option value="218" serprice="200.00" serduration="0">BUILDUP
+                                                            NAIL ART (PER NAILS)</option>
+
+                                                        <option value="219" serprice="2200.00" serduration="0">GEL
+                                                            EXTENSION (TEN FINGER)</option>
+
+                                                        <option value="220" serprice="2400.00" serduration="0">ACRYLIC
+                                                            NAIL EXTENSION (TEN FINGER)</option>
+
+                                                        <option value="221" serprice="1500.00" serduration="0">FAKE
+                                                            NAILS EXTENSION (TEN FINGER)</option>
+
+                                                        <option value="222" serprice="1000.00" serduration="0">OVERLAY
+                                                        </option>
+
+                                                        <option value="223" serprice="1500.00" serduration="0">REFILLING
+                                                        </option>
+
+                                                        <option value="224" serprice="400.00" serduration="0">GEL POLISH
+                                                            REMOVAL</option>
+
+                                                        <option value="225" serprice="700.00" serduration="0">EXTENSION
+                                                            REMOVAL</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="HAND AND FOOT SERVICES">
+
+                                                        <option value="226" serprice="600.00" serduration="0">REGULAR -
+                                                            MANICURE</option>
+
+                                                        <option value="227" serprice="800.00" serduration="0">ROYAL -
+                                                            MANICURE</option>
+
+                                                        <option value="228" serprice="1000.00" serduration="0">LUXURY -
+                                                            MANICURE</option>
+
+                                                        <option value="229" serprice="1200.00" serduration="0">LUXURY
+                                                            WITH PARAFFIN WAX - MANICURE</option>
+
+                                                        <option value="230" serprice="600.00" serduration="0">REGULAR -
+                                                            PEDICURE</option>
+
+                                                        <option value="231" serprice="800.00" serduration="0">ROYAL -
+                                                            PEDICURE</option>
+
+                                                        <option value="232" serprice="1000.00" serduration="0">LUXURY -
+                                                            PEDICURE</option>
+
+                                                        <option value="233" serprice="1200.00" serduration="0">LUXURY
+                                                            WITH PARAFFIN WAX - PEDICURE</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="MAKEUP SERVICES">
+
+                                                        <option value="234" serprice="1500.00" serduration="0">BASIC
+                                                            NEUTRAL MAKEUP - IN SALON</option>
+
+                                                        <option value="235" serprice="2500.00" serduration="0">PARTY
+                                                            MAKEUP - IN SALON</option>
+
+                                                        <option value="236" serprice="4000.00" serduration="0">ADVANCE
+                                                            PARTY MAKEUP ENGAGEMENT /SANGEET/ COCKTAIL PARTY - IN SALON
+                                                        </option>
+
+                                                        <option value="237" serprice="8000.00" serduration="0">BRIDAL /
+                                                            RECEPTION - IN SALON</option>
+
+                                                        <option value="238" serprice="10000.00" serduration="0">MAKEUP -
+                                                            IN SALON</option>
+
+                                                        <option value="239" serprice="2000.00" serduration="0">GROOM
+                                                            MAKEUP - OUTDOOR</option>
+
+                                                        <option value="240" serprice="2000.00" serduration="0">BASIC
+                                                            NEUTRAL MAKEUP - OUTDOOR</option>
+
+                                                        <option value="241" serprice="3000.00" serduration="0">PARTY
+                                                            MAKEUP - OUTDOOR</option>
+
+                                                        <option value="242" serprice="5000.00" serduration="0">ADVANCE
+                                                            PARTY MAKEUP ENGAGEMENT /SANGEET/ COCKTAIL PARTY - OUTDOOR
+                                                        </option>
+
+                                                        <option value="243" serprice="9000.00" serduration="0">BRIDAL /
+                                                            RECEPTION - OUTDOOR</option>
+
+                                                        <option value="244" serprice="12000.00" serduration="0">MAKEUP -
+                                                            OUTDOOR</option>
+
+                                                        <option value="245" serprice="3000.00" serduration="0">TOUCHUP -
+                                                            OUTDOOR</option>
+
+                                                        <option value="246" serprice="3000.00" serduration="0">GROOM
+                                                            MAKEUP - OUTDOOR</option>
+
+                                                        <option value="247" serprice="2500.00" serduration="0">BASIC
+                                                            NEUTRAL MAKEUP - OUTSTATION</option>
+
+                                                        <option value="248" serprice="4000.00" serduration="0">PARTY
+                                                            MAKEUP - OUTSTATION</option>
+
+                                                        <option value="249" serprice="6000.00" serduration="0">ADVANCE
+                                                            PARTY MAKEUP ENGAGEMENT /SANGEET/ COCKTAIL PARTY -
+                                                            OUTSTATION</option>
+
+                                                        <option value="250" serprice="10000.00" serduration="0">BRIDAL /
+                                                            RECEPTION - OUTSTATION</option>
+
+                                                        <option value="251" serprice="15000.00" serduration="0">MAKEUP -
+                                                            OUTSTATION</option>
+
+                                                        <option value="252" serprice="4000.00" serduration="0">TOUCHUP -
+                                                            OUTSTATION</option>
+
+                                                        <option value="253" serprice="4000.00" serduration="0">GROOM
+                                                            MAKEUP - OUTSTATION</option>
+                                                    </optgroup>
+
+
+
+                                                    <optgroup label="PRE-WEDDING">
+
+                                                        <option value="254" serprice="12000.00" serduration="0">
+                                                            PRE-WEDDING - SILVER - BRIDE</option>
+
+                                                        <option value="255" serprice="15000.00" serduration="0">
+                                                            PRE-WEDDING - DIMOND - BRIDE</option>
+
+                                                        <option value="256" serprice="6000.00" serduration="0">
+                                                            PRE-WEDDING - SILVER - GROOM</option>
+
+                                                        <option value="257" serprice="7000.00" serduration="0">GROOM
+                                                            MAKEUP PRE-WEDDING DIAMOND </option>
+                                                    </optgroup>
+
+
+                                                </select><span
+                                                    class="select2 select2-container select2-container--default"
+                                                    dir="ltr" data-select2-id="6811" style="width: 298px;"><span
+                                                        class="selection"><span
+                                                            class="select2-selection select2-selection--single"
+                                                            role="combobox" aria-haspopup="true" aria-expanded="false"
+                                                            tabindex="0" aria-disabled="false"
+                                                            aria-labelledby="select2-app_serv-4n-container"><span
+                                                                class="select2-selection__rendered"
+                                                                id="select2-app_serv-4n-container" role="textbox"
+                                                                aria-readonly="true"><span
+                                                                    class="select2-selection__placeholder">Select
+                                                                    Service</span></span><span
+                                                                class="select2-selection__arrow" role="presentation"><b
+                                                                    role="presentation"></b></span></span></span><span
+                                                        class="dropdown-wrapper" aria-hidden="true"></span></span>
+
+                                                <input class="form-control package_id" type="hidden" name="package_id[]"
+                                                    value="0">
+                                            </div>
+                                            <div class="col-lg-2 col-md-2 col-sm-12">
+                                                <select
+                                                    class="form-control select2-show-search select_staff select2-hidden-accessible"
+                                                    data-placeholder="Select staff" name="staff[]"
+                                                    data-select2-id="6814" tabindex="-1" aria-hidden="true">
+
+                                                    <option value="1" data-select2-id="6816">Admin</option>
+
+                                                    <option value="3">Pooja</option>
+
+                                                    <option value="5">Athrav</option>
+
+                                                    <option value="7">Ritu</option>
+
+                                                    <option value="8">Ankit</option>
+
+                                                    <option value="15">Neha</option>
+
+                                                    <option value="16">Alisha</option>
+
+                                                    <option value="17">Sanjana</option>
+
+                                                    <option value="18">Mayuri</option>
+
+                                                    <option value="19">Jayant</option>
+
+                                                    <option value="20">Kadambari</option>
+
+                                                    <option value="21">Samiksha</option>
+
+                                                </select><span
+                                                    class="select2 select2-container select2-container--default"
+                                                    dir="ltr" data-select2-id="6815" style="width: 190.656px;"><span
+                                                        class="selection"><span
+                                                            class="select2-selection select2-selection--single"
+                                                            role="combobox" aria-haspopup="true" aria-expanded="false"
+                                                            tabindex="0" aria-disabled="false"
+                                                            aria-labelledby="select2-staff-er-container"><span
+                                                                class="select2-selection__rendered"
+                                                                id="select2-staff-er-container" role="textbox"
+                                                                aria-readonly="true"><span
+                                                                    class="select2-selection__placeholder">Select
+                                                                    staff</span></span><span
+                                                                class="select2-selection__arrow" role="presentation"><b
+                                                                    role="presentation"></b></span></span></span><span
+                                                        class="dropdown-wrapper" aria-hidden="true"></span></span>
+                                            </div>
+                                            <div class="col-lg-2 col-md-2 col-sm-12">
+                                                <div class="input-group">
+                                                    <input class="form-control qty" placeholder="Quantity" type="text"
+                                                        autocomplete="off" value="1" name="qty[]">
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-2 col-md-2 col-sm-12">
+                                                <div class="input-group">
+                                                    <input class="form-control price" placeholder="Price" type="text"
+                                                        autocomplete="off" value="0.00" name="price[]">
+                                                </div>
+                                            </div>
+
+                                            <div class="col-lg-2 col-md-2 col-sm-12 ">
+                                                <div class="input-group">
+                                                    <input class="form-control ui-timepicker-input ser_stime" id=""
+                                                        placeholder="Set time" type="time" autocomplete="off"
+                                                        value="22:27" name="serv_time[]">
+                                                    <input type="hidden" class="serv_start_time" value="22:27"
+                                                        name="serv_start_time[]">
+                                                    <!--<input type="hidden" class="serv_end_time" value="22:27" name="serv_end_time[]">-->
+                                                    <input type="hidden" class="pack_service" name="pack_service[]"
+                                                        value="0">
+                                                </div>
+                                            </div>
+                                            <!--   <div class="col-lg-3 col-md-3 col-sm-3">-->
+                                            <!--               <div class="input-group">-->
+                                            <!--	<div class="input-group-prepend">-->
+                                            <!--		<div class="input-group-text">-->
+                                            <!--			<i class="fa fa-clock-o tx-16 lh-0 op-6"></i>-->
+                                            <!--		</div>-->
+                                            <!--	</div><!-- input-group-prepend -->
+                                            <!--	<input class="form-control ui-timepicker-input timepicker ser_etime" id="tpBasic" placeholder="Set time" type="text" autocomplete="off">-->
+                                            <!--</div>-->
+                                            <!--   </div>   -->
+                                            <div class="col-lg-1 col-md-1 col-sm-1">
+                                                <span class="pointer" onclick="removeServiceRow($(this));">
+                                                    <i aria-hidden="true" class="fa fa-window-close-o mt-1"
+                                                        style="font-size:1.25rem"></i>
+                                                </span>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="card card-pricing2 shadow">
+                            <div class="pt-0">
+                                <div class="p-2">
+                                    <div class="">
+                                        <div class="row">
+                                            <div class="col-lg-4 col-md-6 col-sm-12">
+
+                                                <button type="button"
+                                                    class="btn mr-2 mt-1 mb-1 btn-outline-secondary app_select_bo"
+                                                    data-select-bo-id="1"><i class="fe fe-plus"></i>Service</button>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+    </div>
+
+    <!--! ================================================================ !-->
+    <!--! BEGIN: Vendors JS !-->
+    <script src="assets/vendors/js/vendors.min.js"></script>
+    <!-- vendors.min.js {always must need to be top} -->
+    <script src="assets/vendors/js/daterangepicker.min.js"></script>
+    <script src="assets/vendors/js/apexcharts.min.js"></script>
+    <script src="assets/vendors/js/circle-progress.min.js"></script>
+    <!--! END: Vendors JS !-->
+    <!--! BEGIN: Apps Init  !-->
+    <script src="assets/js/common-init.min.js"></script>
+    <script src="assets/js/dashboard-init.min.js"></script>
+    <!--! END: Apps Init !-->
+    <!--! BEGIN: Theme Customizer  !-->
+    <script src="assets/js/theme-customizer-init.min.js"></script>
+    <!--! END: Theme Customizer !-->
+</body>
+
+</html>

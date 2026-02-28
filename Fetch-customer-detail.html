@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="keyword" content="" />
+    <meta name="author" content="flexilecode" />
+    <!--! The above 6 meta tags *must* come first in the head; any other head content must come *after* these tags !-->
+    <!--! BEGIN: Apps Title-->
+    <title>KOZ'M SALON</title>
+    <!--! END:  Apps Title-->
+    <!--! BEGIN: Favicon-->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/k-fevi.png" />
+    <!--! END: Favicon-->
+    <!--! BEGIN: Bootstrap CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+    <!--! END: Bootstrap CSS-->
+    <!--! BEGIN: Vendors CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/vendors.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/daterangepicker.min.css" />
+    <!--! END: Vendors CSS-->
+    <!--! BEGIN: Custom CSS-->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+    <!--! END: Custom CSS-->
+    
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="card-header custom-header">
+            <h3 class="card-title">Fetch Customer Details</h3>
+            <div class="card-options">
+                <button type="button" class="btn btn-app mr-2 mt-1 mb-1 btn-danger pull-right" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+        <div class="card-body">
+            <form id="fetch-detail-form" enctype="multipart/form-data">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-12">
+                        <div class="form-group" id="autoCompleteInfoContact">
+                            <label class="form-label">Select Customer</label>
+                            <div class="input-group"> 
+								<span class="input-group-append">
+																	<button class="btn btn-primary" type="button">+91</button>
+																</span>
+                                <input type="text" class="form-control ui-autocomplete-input" id="info_contact_number" placeholder="Enter Contact Number" required="" autocomplete="off">
+                                <input type="hidden" id="info_customer_id" name="info_customer_id" value="">
+                            </div>
+                            <span id="info_contact_number_error"></span>
+                        <ul id="ui-id-2" tabindex="0" class="ui-menu ui-widget ui-widget-content ui-autocomplete ui-front" style="display: none;"></ul></div>
+                    </div>
+                </div>
+            </form>
+            <div class="row">
+                <div class="col-12" id="info-response-text"></div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>

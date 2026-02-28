@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="x-ua-compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content />
+		<meta name="keyword" content />
+		<meta name="author" content="flexilecode" />
+		<!--! The above 6 meta tags *must* come first in the head; any other head content must come *after* these tags !-->
+		<!--! BEGIN: Apps Title-->
+		<title>KOZ'M SALON</title>
+		<!--! END:  Apps Title-->
+		<!--! BEGIN: Favicon-->
+		<link rel="shortcut icon" type="image/x-icon"
+			href="assets/images/k-fevi.png" />
+		<!--! END: Favicon-->
+		<!--! BEGIN: Bootstrap CSS-->
+		<link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" />
+		<!--! END: Bootstrap CSS-->
+		<!--! BEGIN: Vendors CSS-->
+		<link rel="stylesheet" type="text/css"
+			href="assets/vendors/css/vendors.min.css" />
+		<link rel="stylesheet" type="text/css"
+			href="assets/vendors/css/daterangepicker.min.css" />
+		<!--! END: Vendors CSS-->
+		<!--! BEGIN: Custom CSS-->
+		<link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+		<!--! END: Custom CSS-->
+		<link rel="stylesheet" href="style.css">
+
+	</head>
+
+	<body>
+
+		<div class="modal-content show-modal-content form_content">
+			<div class="card">
+				<div class="card-header mainhead">
+					<h3 class="mb-0 card-title" style="color: #fff;">Add New products</h3>
+				</div>
+				<div class="card-body">
+					<form id="menu-form-pro" enctype="multipart/form-data">
+						<div class="row">
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="name">Product Name</label>
+									<input type="text" class="form-control" name="name" id="product_name"
+										placeholder="Name" value required>
+									<input type="hidden" class="form-control" id="itemid" name="id" value
+										required>
+									<input type="hidden" class="form-control" id="tableName"
+										value="products">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12" style="display:none;">
+								<div class="form-group">
+									<label for="short_name">Short name</label>
+									<input type="text" class="form-control" name="short_name"
+										id="short_name" placeholder="Short Name" value>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="price">Price</label>
+									<input type="text" class="form-control numb decimal_price" name="price"
+										id="price" placeholder="Price" value>
+								</div>
+							</div>
+							<!--<div class="col-lg-4 col-md-6 col-sm-12">	-->
+							<!--				<div class="form-group">-->
+							<!--		<label for="mrp">MRP</label>-->
+							<!--					<input type="text" class="form-control numb decimal_price" name="mrp" id="mrp" placeholder="MRP" value=""  > -->
+							<!--				</div>-->
+							<!--			</div>-->
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="mrp">HSN code</label>
+									<input type="text" class="form-control numb hsn_code" name="hsn_code"
+										id="hsn_code" placeholder="HSN code" value="0">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="unit">Unit</label>
+									<select type="text" class="form-control unit" name="unit" required>
+
+										<optgroup label="Unit">
+
+											<option value="6">Pcs</option>
+
+										</optgroup>
+
+										<optgroup label="solid">
+
+											<option value="1">KG</option>
+
+											<option value="2">G</option>
+
+											<option value="5">mg</option>
+
+										</optgroup>
+
+										<optgroup label="liquid">
+
+											<option value="3">L</option>
+
+											<option value="4">ML</option>
+
+										</optgroup>
+									</select>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12" id="qty_div"
+								style="display:none;">
+								<div class="form-group">
+									<label for="qty" id="qty_label">Unit Qty</label>
+									<input type="text" class="form-control numb qty" name="qty" id="qty"
+										placeholder="qty" value="1">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="short_name" id="opening_label">Opening Stock in Pcs</label>
+									<input type="text" class="form-control"
+										name="opening_stock_parent_unit" id="opening_stock_parent_unit"
+										placeholder="Opening Stock" value="0">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12" id="sub_unit_opening"
+								style="display:none;">
+								<div class="form-group">
+									<label for="short_name">Opening Stock in Pcs</label>
+									<input type="text" class="form-control" name="opening_stock_pcs"
+										id="opening_stock_pcs" placeholder="Opening Stock" value="0">
+								</div>
+							</div>
+
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="mrp">Reward points</label>
+									<input type="text" class="form-control numb reward_point"
+										name="reward_point" id="reward_point" placeholder="Reward points"
+										value="0">
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="mrp">Product Barcode</label>
+									<input type="text" class="form-control numb product_barcode"
+										name="product_barcode" id="product_barcode" placeholder="Barcode"
+										value>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="product-image">products image (260 x 270 px)</label>
+									<input type="file" class="form-control" name="product-image"
+										id="product-image">
+									<span></span>
+								</div>
+							</div>
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label>Product Salon Use or Not?</label>
+									<div class="input-group">
+										<select class="form-control" name="product_salon_use">
+											<option value="0">No</option>
+											<option value="1">Yes</option>
+										</select>
+									</div>
+								</div>
+							</div>
+
+							<div class="col-lg-4 col-md-4 col-sm-12" style="display:none;">
+								<div class="form-group">
+									<label for="branch_id">Select branch</label>
+									<select type="text" class="form-control" name="branch_id"
+										id="branch_id" required>
+										<option value="535">Kozm the unisex salon</option>
+
+									</select>
+								</div>
+							</div>
+
+							<div class="col-lg-4 col-md-6 col-sm-12">
+								<div class="form-group">
+									<label for="remarks">Remarks</label>
+									<input type="text" class="form-control" name="remarks" id="remarks"
+										placeholder="Remarks" value>
+								</div>
+
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12">
+								&nbsp;&nbsp;<button type="button"
+									class="btn btn-app mr-2 mt-1 mb-1 btn-secondary pull-right"
+									data-dismiss="modal">Close</button>
+								<button id="menu-save-button"
+									class="btn btn-app btn-danger mr-2 mt-1 mb-1 us-button pull-right">
+									<i class="fa fa-save"></i> Save
+								</button>
+
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+			<script>
+	$(function(){ 
+		$('.unit').on('change',function(){
+			var unit_val = $(this).val();
+			var unit_name = $(this).find('option:selected').html();
+			if(unit_val=='6'){
+				$('#qty_div').hide();
+				$('#qty_label').html('Qty');
+				$('#sub_unit_opening').hide();
+				$('#opening_label').html('Opening Stock in Pcs');
+			}else if(unit_val!='6'){
+				$('#qty_div').show();
+				$('#qty_label').html('1 Pc how much '+unit_name);
+				$('#sub_unit_opening').show();
+				$('#opening_label').html('Opening Stock in '+unit_name);
+			}
+		});
+		
+		$('#qty').keyup(function(){
+		    var qty = parseFloat($(this).val())||1;
+		    var parent_opening_value = parseFloat($('#opening_stock_parent_unit').val())||0;
+		    $('#opening_stock_pcs').val(Math.ceil(parent_opening_value/qty));
+		});
+		
+		$('#opening_stock_parent_unit').keyup(function(){
+		    var qty = parseFloat($('#qty').val())||1;
+		    var parent_opening_value = parseFloat($(this).val())||0;
+		    $('#opening_stock_pcs').val(Math.ceil(parent_opening_value/qty));
+		});
+		
+		$('#opening_stock_pcs').keyup(function(){
+		    var qty = parseFloat($('#qty').val())||1;
+		    var opening_stock_pcs = parseFloat($(this).val())||0;
+		    $('#opening_stock_parent_unit').val((opening_stock_pcs*qty).toFixed(2));
+		});
+		
+		$('#menu-form-pro').on('submit',function(e){ 
+		   
+			e.preventDefault();
+			
+			  	$('.us-button').toggleClass('btn-loading '); 
+			  var edit_id = $('#itemid').val();
+			  var qstr="products";
+			  if(edit_id > 0){
+				qstr += "?akey=edit&edit_id="+edit_id;
+			  }else{
+			     qstr += "?akey=new";
+			  }
+			   
+			    $.ajax({
+					url: CDN+qstr,
+					type: "POST",             
+					data: new FormData(this), // Data sent to server, a set of key/value pairs (i.e. form fields and values)
+                    dataType: 'json',
+					contentType: false,       // The content type used when sending data to the server.
+					cache: false,             // To unable request pages to be cached
+					processData:false,        // To send DOMDocument or non processed data file it is set to false
+					success: function(data)   // A function to be called if request succeeds
+					{
+					$('.us-button').toggleClass('btn-loading ');  
+					  if(data['success'] == '2'){
+					    verify_session();
+					  }else if(data['success'] == '1'){
+						  $('#menu-form-pro').find("input").val("");
+						  process_datatable();
+				          notif({
+                				msg: data['msg'],
+                			    type: "custommsgSuccess",
+                				position: "right"
+                			});
+					  }else if(data['success'] == '0'){
+						    notif({
+                				msg: data['msg'],
+                			    type: "custommsgSuccess",
+                				position: "right"
+                			});
+					  }else{
+						    notif({
+                				msg: "Something went wrong.",
+                				type: "warning",
+                				position: "center"
+                			});
+					  }
+					   // if(edit_id > 0){
+					     $("#largeModal").modal('hide');
+					   // }
+					},
+					error: function (xhr, ajaxOptions, thrownError) {  
+					    verify_session();
+					}
+				});
+				
+		});
+		 	
+		
+		fieldsValidate();
+ 
+	});
+	</script>
+
+			<script type="text/javascript" language="javascript"
+				src="datatables/alltables.js"></script>
+		</div>
+		<div class="divOverlay" id="overlay">
+			<img src class="overlay-gif">
+		</div>
+
+		<div class="dropdown info-float-btn"
+			style="position: fixed;right: 10px;bottom: 10px;z-index: 120000 !important;">
+			<button type="button"
+				onclick="record_edit('0','fetch_info','','','_info_modal');"
+				class="btn btn-info mr-2"
+				style="margin-top:8px;border:none;padding: 0px;display: flex;align-items: center;justify-content: center;width: 40px;height: 40px;"><i
+					class="fa fa-info-circle" aria-hidden="true"
+					style="font-size: 30px;padding: 0 4px;"></i></button>
+		</div>
+		<div class="dropdown info-float-btn"
+			style="position: fixed;right: 10px;bottom: 10px;z-index: 120000 !important;">
+			<button type="button" id="another_bill_btn"
+				onclick="window.open('https://file:///E:/New%20Salon/Duralux-admin-1.0.0/Duralux-admin-1.0.0/Quick-bill.html');"
+				class="btn btn-warning mr-2"
+				style="padding: 0px 10px; display: flex; align-items: center; justify-content: center; width: auto; height: 40px; position: fixed; right: 60px; bottom: 10px;">Do
+				Another Billing</button>
+		</div>
+
+	</body>
+</html>
